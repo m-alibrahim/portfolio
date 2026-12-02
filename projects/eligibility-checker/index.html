@@ -200,7 +200,7 @@ input[type=text]:focus,input[type=tel]:focus{outline:2px solid var(--navy);outli
     <div class="alt">إذا لم يفتح واتساب، تواصل معنا على الرقم <bdi>05XXXXXXXX</bdi><button type="button" class="ghost" id="copyNum">نسخ الرقم</button><button type="button" class="ghost" id="copyMsg">نسخ الرسالة</button></div>
   </div>
 
-  <p class="foot">النتيجة الظاهرة في هذه الصفحة مبدئية، وتعتمد على إجاباتك فقط، ولا تعد رأيا قانونيا. المرجع: الأمر الملكي رقم (54152) وتاريخ 5/7/1447هـ، والآليات والإجراءات الصادرة بقرار مجلس إدارة هيئة الزكاة والضريبة والجمارك المنشورة في 13 أكتوبر 2026. لا تحفظ هذه الصفحة أي بيانات، وتنتقل إجاباتك فقط عبر رسالة واتساب التي ترسلها بنفسك.</p>
+  <p class="foot">النتيجة الظاهرة في هذه الصفحة مبدئية، وتعتمد على إجاباتك فقط، ولا تعد رأيا قانونيا. المرجع: الأمر الملكي رقم (54152) وتاريخ 5/7/1447ه، والآليات والإجراءات الصادرة بقرار مجلس إدارة هيئة الزكاة والضريبة والجمارك المنشورة في 13 أكتوبر 2026. لا تحفظ هذه الصفحة أي بيانات، وتنتقل إجاباتك فقط عبر رسالة واتساب التي ترسلها بنفسك.</p>
 </main>
 
 <script>
@@ -258,7 +258,7 @@ input[type=text]:focus,input[type=tel]:focus{outline:2px solid var(--navy);outli
     if(!r) p.push("أكمل الإجابة عن الأسئلة من 1 إلى 6");
     if(!document.getElementById("name").value.trim()) p.push("اكتب اسمك");
     var ph=document.getElementById("phone").value.replace(/[\s-]/g,"").replace(/[٠-٩]/g,function(c){return String(c.charCodeAt(0)-1632);});
-    if(!/^(05\d{8}|\+?9665\d{8})$/.test(ph)) p.push("اكتب رقم جوال صحيحا يبدأ بـ 05");
+    if(!/^(05\d{8}|\+?9665\d{8})$/.test(ph)) p.push("اكتب رقم جوال صحيحا يبدأ ب 05");
     if(!agree.checked) p.push("وافق على استخدام البيانات لدراسة الطلب");
     return p;
   }
@@ -305,4 +305,5 @@ input[type=text]:focus,input[type=tel]:focus{outline:2px solid var(--navy);outli
 })();
 </script>
 
+<a id="pf-pill" href="../../#work" style="position:fixed;bottom:14px;left:14px;z-index:99999;background:#070b16;color:#fff;font:600 13px/1.4 'IBM Plex Sans Arabic',system-ui,sans-serif;padding:9px 14px;border-radius:999px;text-decoration:none;box-shadow:0 6px 20px rgba(0,0,0,.3);border:1px solid #d09a6c;direction:rtl">نسخة تجريبية ببيانات وهمية، رجوع للموقع</a>
 </body></html>

@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Model library | Mohammed Alibrahim</title>
+<meta name="description" content="Models of systems and tools I built in my work. Browse each one with fictional data, then take the prompt and build your own version in your company&#x27;s identity.">
+<meta name="theme-color" content="#070b16">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/site.css">
+<style>body{font-family:"Manrope","IBM Plex Sans Arabic",system-ui,sans-serif}</style>
+</head>
+<body class="libpage">
+<a class="skip" href="#main">Skip to content</a>
+<header class="bar on"><div class="wrap">
+<a class="brand" href="../"><strong>Mohammed Alibrahim</strong><span>Business development consultant</span></a>
+<nav class="links" aria-label="Menu"><a href="../">Home</a><a href="../#services">Services</a><a href="../#work">Work</a></nav>
+<a class="lang" href="../../library/" lang="ar">العربية</a>
+<a class="btn primary small" href="../#book">Book a consultation</a>
+</div></header>
+<main id="main"><div class="wrap">
+<div class="libhead"><div><h1>Model library</h1><p class="sub">Models of systems and tools I built in my work. Browse each one with fictional data, then take the prompt and build your own version in your company&#x27;s identity.</p></div></div>
+<form class="ask" id="ask" onsubmit="return false">
+<div><h2>Tell me about your company</h2><p>Answer these once and your answers are written into every prompt automatically.</p><p class="logo">Logo: attach your logo file with the prompt when you paste it.</p></div>
+<div class="fields">
+<label>Company name<input name="company" placeholder="e.g. Horizon Co." maxlength="80"></label>
+<label>Sector<input name="sector" placeholder="e.g. legal, consulting, technology" maxlength="80"></label>
+<label>Main brand colour<span class="colorrow"><input name="color" type="color" value="#0d1730"><output>#0d1730</output></span></label>
+<label>System language<select name="ui"><option>English</option><option>Arabic</option><option>Arabic and English</option></select></label>
+</div></form>
+<p class="howto">Paste the prompt into Claude or any AI assistant that builds apps, and answer its questions.</p>
+<ul class="models"><li class="model"><div class="vis"><img src="../../assets/shots/candidate-evaluation.jpg" width="1200" height="750" loading="lazy" alt=""></div><div class="body"><h2>Candidate evaluation system</h2><p>Several interviewers score a candidate on shared criteria, then results are compared and exported as a report.</p><div class="acts"><button class="btn primary small copy" type="button">Copy the prompt</button><a class="tlink" href="../../projects/candidate-evaluation/">Browse the model</a></div><details><summary>Show the prompt</summary><pre class="prompt" data-body="A candidate evaluation system for hiring. Requirements:
+1. An admin page where I add candidates, the role and the interviewers.
+2. A scoring form with general criteria and role-specific criteria, each scored 1 to 5 with a note, weighted 40% general and 60% role-specific.
+3. Each interviewer scores independently, with strengths, weaknesses and a recommendation.
+4. An analysis page that compares candidates and shows each interviewer&#x27;s average.
+5. A PDF report export per candidate." dir="ltr"></pre></details></div></li><li class="model"><div class="vis"><div class="noshot" aria-hidden="true"><span></span><span></span><span></span><span></span></div></div><div class="body"><h2>Employee performance review system</h2><p>A periodic review with weighted criteria that combines self-assessment and manager assessment and ends with a development plan.</p><div class="acts"><button class="btn primary small copy" type="button">Copy the prompt</button><span class="nodemo">No demo yet</span></div><details><summary>Show the prompt</summary><pre class="prompt" data-body="A periodic employee performance review system. Requirements:
+1. A list of employees, departments and managers.
+2. A quarterly or annual review cycle with weighted criteria: goals, competencies and behaviour.
+3. A self-assessment by the employee and an assessment by the manager, with a comparison.
+4. A development plan for each employee.
+5. A management dashboard showing the distribution of results, and a report per employee." dir="ltr"></pre></details></div></li><li class="model"><div class="vis"><div class="noshot" aria-hidden="true"><span></span><span></span><span></span><span></span></div></div><div class="body"><h2>Service contract usage tracker</h2><p>Logs every client request against their package limits, warns before the limit is passed, and produces a monthly report.</p><div class="acts"><button class="btn primary small copy" type="button">Copy the prompt</button><span class="nodemo">No demo yet</span></div><details><summary>Show the prompt</summary><pre class="prompt" data-body="A usage tracker for annual service contracts. Requirements:
+1. Each client has a package with a yearly limit per service, in hours or number of requests.
+2. Log every request: client, service, date, quantity and owner.
+3. A dashboard showing each client&#x27;s usage per service, with a warning at 80% and when the limit is passed.
+4. A monthly report per client, ready to send.
+5. A list of out-of-package requests to invoice." dir="ltr"></pre></details></div></li><li class="model"><div class="vis"><img src="../../assets/shots/client-needs-questionnaire.jpg" width="1200" height="750" loading="lazy" alt=""></div><div class="body"><h2>Client needs questionnaire</h2><p>A questionnaire where the client estimates their yearly need for each service, which then shapes the offer.</p><div class="acts"><button class="btn primary small copy" type="button">Copy the prompt</button><a class="tlink" href="../../projects/client-needs-questionnaire/">Browse the model</a></div><details><summary>Show the prompt</summary><pre class="prompt" data-body="An annual client needs questionnaire. Requirements:
+1. Basic client details.
+2. A list of our services, where the client picks the expected yearly volume for each from preset options.
+3. A progress bar and automatic saving.
+4. A summary page the client reviews before sending.
+5. Answers sent to my email, with a summary suggesting the right package.
+Ask me first for our list of services." dir="ltr"></pre></details></div></li><li class="model"><div class="vis"><img src="../../assets/shots/bd-pipeline-tracker.jpg" width="1200" height="750" loading="lazy" alt=""></div><div class="body"><h2>BD pipeline tracker</h2><p>Accounts, opportunities by stage, tasks, and contracts with collections in one place.</p><div class="acts"><button class="btn primary small copy" type="button">Copy the prompt</button><a class="tlink" href="../../projects/bd-pipeline-tracker/">Browse the model</a></div><details><summary>Show the prompt</summary><pre class="prompt" data-body="A pipeline tracker for a business development team. Requirements:
+1. Accounts and contacts.
+2. Opportunities on a board with stages that cards are dragged between, from first contact to signed, with value, owner and next step.
+3. A Today page for late tasks and opportunities needing follow-up.
+4. Contracts and payments, including late ones.
+5. An activity log per account." dir="ltr"></pre></details></div></li><li class="model"><div class="vis"><img src="../../assets/shots/client-intake.jpg" width="1200" height="750" loading="lazy" alt=""></div><div class="body"><h2>Client intake file</h2><p>Turns notes from a first call into an organised file the client completes.</p><div class="acts"><button class="btn primary small copy" type="button">Copy the prompt</button><a class="tlink" href="../../projects/client-intake/">Browse the model</a></div><details><summary>Show the prompt</summary><pre class="prompt" data-body="A new-client intake tool. Requirements:
+1. A box where I paste my first-call notes as written.
+2. It produces a client file with a summary of what we understood, specific questions about what is missing, and a list of required documents.
+3. The client completes the file themselves.
+4. A ready WhatsApp message for sending the file.
+5. A printable version." dir="ltr"></pre></details></div></li><li class="model"><div class="vis"><img src="../../assets/shots/cold-calling-system.jpg" width="1200" height="750" loading="lazy" alt=""></div><div class="body"><h2>Cold-calling system</h2><p>A calling list with a card for every name that prepares the rep for the call.</p><div class="acts"><button class="btn primary small copy" type="button">Copy the prompt</button><a class="tlink" href="../../projects/cold-calling-system/">Browse the model</a></div><details><summary>Show the prompt</summary><pre class="prompt" data-body="A cold-calling system for a sales rep. Requirements:
+1. A prospect list I upload from a file.
+2. A call card for each name: who they are, company background, reason for the call, talking points, and likely objections with responses.
+3. Log each call&#x27;s outcome and follow-up date.
+4. Counters: called, interested, remaining.
+5. Search and filter by sector and status." dir="ltr"></pre></details></div></li><li class="model"><div class="vis"><img src="../../assets/shots/eligibility-checker.jpg" width="1200" height="750" loading="lazy" alt=""></div><div class="body"><h2>Eligibility checker</h2><p>A few short questions that tell a visitor within a minute whether they qualify.</p><div class="acts"><button class="btn primary small copy" type="button">Copy the prompt</button><a class="tlink" href="../../projects/eligibility-checker/">Browse the model</a></div><details><summary>Show the prompt</summary><pre class="prompt" data-body="An eligibility checker for a marketing campaign. Requirements:
+1. Short questions in plain language for the visitor to answer.
+2. An instant result: eligible, not eligible, or needs review, with the reason.
+3. A button that sends the eligible visitor to WhatsApp with a summary of their answers.
+4. A single fast page that works well on mobile.
+Ask me first for the eligibility rules and the WhatsApp number." dir="ltr"></pre></details></div></li></ul>
+<section class="skills"><h2>Ready-made skills</h2><p>Skill files you install in Claude and adapt to your work.</p><ul><li><h3>Proposal and tender skills</h3><p>Three skills that run inside Claude: tender proposals from booklet to final file, client files, and redaction of sensitive data.</p><a class="tlink" href="https://github.com/m-alibrahim/portfolio/tree/main/projects/claude-skills">Open the files</a></li><li><h3>Dream 100 targeting toolkit</h3><p>A chain of skills that builds a list of 100 target companies, their decision-makers and a message for each.</p><a class="tlink" href="https://github.com/m-alibrahim/portfolio/tree/main/projects/recruitment-dream-100-toolkit">Open the files</a></li></ul></section>
+</div></main>
+<footer><div class="wrap"><span>© 2026 Mohammed Alibrahim</span><span class="sp"></span><a href="https://www.linkedin.com/in/mohammed-al-ibrahim-0b7192275/">LinkedIn</a><a href="https://wa.me/966595521229?text=Hello%2C%20I%20found%20you%20through%20your%20website%20and%20would%20like%20to%20ask%20about%20your%20services.">WhatsApp</a><a href="mailto:m.alibrahim.ksa@gmail.com">Email</a></div></footer>
+<a class="fab" href="https://wa.me/966595521229?text=Hello%2C%20I%20found%20you%20through%20your%20website%20and%20would%20like%20to%20ask%20about%20your%20services." aria-label="WhatsApp"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M21 11.5a8.5 8.5 0 0 1-12.7 7.400L3 20.500l1.500-5.100A8.500 8.500 0 1 1 21 11.500z" fill="none" stroke="currentColor" stroke-width="1.800" stroke-linejoin="round"/><path d="M9 9.500c0 3 2.500 5.500 5.500 5.500" fill="none" stroke="currentColor" stroke-width="1.800" stroke-linecap="round"/></svg></a>
+<script>window.LIB={"tpl": "Build me {body}\n\nAbout my organisation:\n- Name: {company}\n- Sector: {sector}\n- Main brand colour: {color}\n- Logo: attached to this message; place it at the top of the page.\n- System language: {ui}\n\nBuild rules:\n- A web app that runs in the browser, with a clean design that works on mobile and desktop.\n- Use my sector's terms and examples.\n- Start with fictional sample data so I can see it working, with a button to clear it.\n- Before you start, ask me about any missing detail, such as service names, criteria or stages.", "blankCompany": "[your company name]", "blankSector": "[your sector]", "copy": "Copy the prompt", "copied": "Copied"};</script>
+<script src="../../assets/library.js" defer></script>
+</body>
+</html>

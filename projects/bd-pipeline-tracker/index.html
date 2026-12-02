@@ -487,7 +487,7 @@ dialog::backdrop{background:var(--scrim)}
       </label>
       <label class="fld" id="w-advWrap"><span>نسبة المقدم %</span><input id="w-adv" type="number" min="1" max="99" value="50"></label>
       <label class="fld" id="w-cntWrap" hidden><span>عدد الدفعات</span><input id="w-count" type="number" min="2" max="24" value="3"></label>
-      <small class="fld wide muted">يُنشأ جدول سداد مبدئي تقدر تعدّل مبالغه وتواريخه من صفحة التعاقدات.</small>
+      <small class="fld wide muted">ينشأ جدول سداد مبدئي تقدر تعدل مبالغه وتواريخه من صفحة التعاقدات.</small>
     </div>
     <div class="dlg-f"><button type="submit" class="btn primary">حفظ ونقل للتعاقدات</button><button type="button" class="btn" data-close>إلغاء</button></div>
   </form>
@@ -502,9 +502,9 @@ dialog::backdrop{background:var(--scrim)}
         <select id="l-pick">
           <option value="">— اختر —</option>
           <option>الأتعاب أعلى من ميزانية العميل</option>
-          <option>اختار مكتبًا آخر</option>
+          <option>اختار مكتبا آخر</option>
           <option>تأجيل الموضوع</option>
-          <option>عالج الموضوع داخليًا</option>
+          <option>عالج الموضوع داخليا</option>
           <option>لم يستجب بعد المتابعة</option>
           <option>خارج نطاق خدماتنا</option>
         </select>
@@ -522,6 +522,27 @@ dialog::backdrop{background:var(--scrim)}
 <div class="toast" id="toast" hidden></div>
 
 <script>
+/* Demo seed: fictional accounts so the tracker opens with something to explore. All names are invented. */
+(function(){const K="crm.demo.";try{if(localStorage.getItem(K+"seeded"))return;
+const D=n=>{const d=new Date();d.setDate(d.getDate()+n);return d.toISOString().slice(0,10)};const now=new Date().toISOString();
+const A=[["ac1","شركة أفق الشمال للمقاولات","شركة","سلمان الحربي","المدير المالي",true],["ac2","مجموعة سدرة الطبية","شركة","نورة العتيبي","مديرة الشؤون القانونية",false],["ac3","شركة ميار للأغذية","شركة","فهد القحطاني","الرئيس التنفيذي",true],["ac4","دار الواحة للتطوير العقاري","شركة","عبدالله الدوسري","مدير العقود",false],["ac5","تلال للخدمات اللوجستية","شركة","ريم الشهري","مديرة العمليات",false],["ac6","مركز الابتكار البلدي","جهة حكومية","خالد المطيري","مدير المشتريات",false],["ac7","ماجد السبيعي","فرد","",  "",false],["ac8","شركة ركن للتقنية","شركة","هند الزهراني","المديرة العامة",false]];
+const accounts={};A.forEach((a,i)=>accounts[a[0]]={name:a[1],kind:a[2],phone:"05500000"+(10+i),email:a[2]==="فرد"?"":"contact"+(i+1)+"@example.com",acquired:a[5],notes:"",contacts:a[3]?[{id:"p"+i,name:a[3],title:a[4],phone:"",email:""}]:[],createdAt:now,updatedAt:now});
+const deal=(id,ac,title,service,value,stage,owner,pri,next,nd,extra)=>Object.assign({account:ac,title,service,value,stage,prevStage:"",stageAt:D(-6),owners:[owner],priority:pri,next,nextDate:nd,desc:"",reason:"",lostDate:"",contractAmount:null,contractDate:"",terms:"مقدم ومؤخر",payments:[],createdAt:now,updatedAt:now},extra||{});
+const deals={
+d1:deal("d1","ac2","رعاية قانونية سنوية","رعاية سنوية",180000,"s4","مسؤول 1","عالية","متابعة الرد على عرض الأتعاب",D(1)),
+d2:deal("d2","ac4","مراجعة عقود المقاولين","عقود واتفاقيات",65000,"s3","مسؤول 2","متوسطة","استلام نماذج العقود الحالية",D(3)),
+d3:deal("d3","ac5","تحصيل مستحقات متأخرة","تحصيل",240000,"s5","مسؤول 1","عالية","اجتماع لتحديد نسبة الأتعاب",D(0)),
+d4:deal("d4","ac6","استشارة في لائحة المشتريات","استشارات",40000,"s2","مسؤول 3","متوسطة","إرسال محضر الاجتماع",D(-2)),
+d5:deal("d5","ac7","قسمة تركة","تركات",30000,"s1","مسؤول 2","منخفضة","اتصال تعريفي ثان",D(5)),
+d6:deal("d6","ac8","تأسيس شركة تابعة","تأسيس شركات",55000,"s2","مسؤول 3","متوسطة","تجهيز قائمة المستندات",D(2)),
+d7:deal("d7","ac1","رعاية قانونية سنوية","رعاية سنوية",150000,"won","مسؤول 1","عالية","","",{contractAmount:150000,contractDate:D(-40),terms:"دفعات متعددة",payments:[{id:"p1",label:"الدفعة الأولى",amount:75000,due:D(-38),paid:true,paidDate:D(-36),invoice:"INV-001"},{id:"p2",label:"الدفعة الثانية",amount:75000,due:D(20),paid:false,paidDate:"",invoice:""}]}),
+d8:deal("d8","ac3","قضية تجارية","قضايا",90000,"won","مسؤول 2","عالية","","",{contractAmount:90000,contractDate:D(-20),payments:[{id:"p3",label:"مقدم",amount:45000,due:D(-18),paid:true,paidDate:D(-17),invoice:"INV-002"},{id:"p4",label:"مؤخر",amount:45000,due:D(-3),paid:false,paidDate:"",invoice:""}]}),
+d9:deal("d9","ac8","عقد عمل نموذجي","عقود واتفاقيات",12000,"lost","مسؤول 3","منخفضة","","",{reason:"السعر",lostDate:D(-9)})};
+const act=(ac,d,type,text,n)=>({type,text,date:D(n),account:ac,deal:d,createdAt:now});
+const acts={a1:act("ac2","d1","اجتماع","اجتماع تعريفي مع الإدارة القانونية، وطلبوا عرضا بباقتين.",-9),a2:act("ac2","d1","عرض أتعاب","أرسل عرض الرعاية السنوية بمستويين.",-6),a3:act("ac5","d3","اتصال","أكدت مديرة العمليات حجم المديونية وعدد العملاء المتأخرين.",-4),a4:act("ac4","d2","بريد","طلبنا نماذج العقود الحالية للمراجعة.",-3),a5:act("ac6","d4","اجتماع","اجتماع أولي لمناقشة اللائحة الجديدة.",-5),a6:act("ac1","d7","ملاحظة","العميل راض عن أول شهرين، ومهتم بإضافة خدمة التحصيل.",-2),a7:act("ac7","d5","واتساب","أرسل صك حصر الورثة.",-1)};
+const todo=(title,n,pri,owner,ac,d,done)=>({title,due:D(n),priority:pri,owner,done:!!done,doneAt:done?D(-1):"",account:ac,deal:d,createdAt:now});
+const todos={t1:todo("متابعة الموافقة على عرض الرعاية",1,"عالية","مسؤول 1","ac2","d1"),t2:todo("إرسال محضر اجتماع المشتريات",-2,"عاجلة","مسؤول 3","ac6","d4"),t3:todo("تحضير نقاط التفاوض على الأتعاب",0,"عالية","مسؤول 1","ac5","d3"),t4:todo("تذكير بالدفعة المتأخرة",0,"عالية","مسؤول 2","ac3","d8"),t5:todo("ترتيب اجتماع ربع سنوي مع العميل",7,"متوسطة","مسؤول 1","ac1","d7"),t6:todo("إرسال قائمة مستندات التأسيس",-1,"متوسطة","مسؤول 3","ac8","d6",true)};
+const put=(c,o)=>localStorage.setItem(K+c,JSON.stringify(o));put("accounts",accounts);put("deals",deals);put("acts",acts);put("todos",todos);localStorage.setItem(K+"seeded","1");}catch(e){}})();
 /* Demo storage: a tiny localStorage-backed stand-in for the hosted database. */
 (function(){if(window.claude)return;const K="crm.demo.";const subs={};
 function load(c){try{return JSON.parse(localStorage.getItem(K+c)||"{}")}catch(e){return{}}}
@@ -535,7 +556,7 @@ const STAGES = [
   {id:"s1", name:"تواصل أولي"},
   {id:"s2", name:"اجتماع واستشارة"},
   {id:"s3", name:"دراسة الملف والمستندات"},
-  {id:"s4", name:"عرض أتعاب مقدّم"},
+  {id:"s4", name:"عرض أتعاب مقدم"},
   {id:"s5", name:"تفاوض"}
 ];
 const WON = "won", LOST = "lost";
@@ -595,14 +616,14 @@ function ago(s){
   if (n === 1) return "أمس";
   if (n === 2) return "قبل يومين";
   if (n <= 10) return "قبل " + n + " أيام";
-  return "قبل " + n + " يومًا";
+  return "قبل " + n + " يوما";
 }
 function dueLabel(s){
   if (!s) return "";
   const n = days(today(), s);
   if (n === 0) return "اليوم";
-  if (n === 1) return "غدًا";
-  if (n === -1) return "متأخر يومًا";
+  if (n === 1) return "غدا";
+  if (n === -1) return "متأخر يوما";
   if (n < 0) return "متأخر " + (-n) + " أيام";
   return fmtDate(s);
 }
@@ -653,7 +674,7 @@ function needsFollow(d){
   if (overdue(d)) return ["موعد المتابعة " + dueLabel(d.nextDate), "bad", 3];
   if (d.nextDate === today()) return ["متابعة اليوم", "warn", 2];
   const c = coldLevel(d);
-  if (c === "bad") return ["بدون نشاط " + idleDays(d) + " يومًا", "bad", 1];
+  if (c === "bad") return ["بدون نشاط " + idleDays(d) + " يوما", "bad", 1];
   if (!d.next) return ["لا يوجد إجراء قادم", "warn", 0];
   return null;
 }
@@ -694,7 +715,7 @@ function put(col, obj){
   if (!live) return;
   const data = Object.assign({}, obj); delete data.id;
   db.collection(col).doc(obj.id).set(JSON.parse(JSON.stringify(data)))
-    .then(stamp).catch(e => { setSync("تعذّر الحفظ — تحقق من الاتصال"); });
+    .then(stamp).catch(e => { setSync("تعذر الحفظ — تحقق من الاتصال"); });
 }
 function remove(col, id){
   S[col] = S[col].filter(x => x.id !== id);
@@ -744,7 +765,7 @@ function render(force){
   page.innerHTML = "";
   if (!loaded){ page.append(h("div", {class:"loading", text:"جاري تحميل البيانات…"})); return; }
   if (!live && !S.accounts.length){
-    page.append(h("div", {class:"loading", text:"تعذّر الوصول لقاعدة البيانات في هذا العرض. افتح الرابط وأنت مسجّل دخول في حسابك."}));
+    page.append(h("div", {class:"loading", text:"تعذر الوصول لقاعدة البيانات في هذا العرض. افتح الرابط وأنت مسجل دخول في حسابك."}));
   }
   ({today: pageToday, deals: pageDeals, accounts: pageAccounts, contracts: pageContracts, tasks: pageTasks}[ui.view] || pageToday)(page);
   const nbw = page.querySelector(".board-wrap"); if (nbw) nbw.scrollLeft = ui.boardScroll;
@@ -854,7 +875,7 @@ function logger(accountId, dealId){
 }
 
 function timeline(list){
-  if (!list.length) return h("div", {class:"empty-s", text:"لا يوجد نشاط مسجّل بعد."});
+  if (!list.length) return h("div", {class:"empty-s", text:"لا يوجد نشاط مسجل بعد."});
   const sorted = list.slice().sort((a, b) => (b.date + b.createdAt).localeCompare(a.date + a.createdAt));
   return h("div", {class:"timeline"}, sorted.map(a => {
     const d = a.deal ? byId("deals", a.deal) : null;
@@ -967,7 +988,7 @@ function pageToday(page){
   const recent = S.acts.filter(a => O === "الكل" || (a.deal ? ownsDeal(byId("deals", a.deal) || {}, O) : S.deals.some(d => d.account === a.account && ownsDeal(d, O)))).sort((a, b) => (b.date + b.createdAt).localeCompare(a.date + a.createdAt)).slice(0, 8);
   page.append(h("section", {class:"panel", style:"margin-top:16px"},
     h("div", {class:"panel-h"}, h("h2", {text:"آخر النشاطات"})),
-    h("div", {class:"rowlist"}, recent.length ? recent.map(a => actRow(a, true)) : h("div", {class:"empty-s", text:"سجّل أول نشاط من ملف أي فرصة أو عميل."}))));
+    h("div", {class:"rowlist"}, recent.length ? recent.map(a => actRow(a, true)) : h("div", {class:"empty-s", text:"سجل أول نشاط من ملف أي فرصة أو عميل."}))));
 }
 
 /* ================= page: deals ================= */
@@ -1018,7 +1039,7 @@ function avgCycle(){
   const won = S.deals.filter(d => d.stage === WON && d.contractDate && d.createdAt);
   if (!won.length) return "—";
   const avg = won.reduce((a, d) => a + Math.max(0, days(d.createdAt.slice(0, 10), d.contractDate)), 0) / won.length;
-  return Math.round(avg) + " يومًا";
+  return Math.round(avg) + " يوما";
 }
 
 let dragId = null;
@@ -1173,7 +1194,7 @@ function buildSchedule(total, terms, start, advPct, count){
 
 /* ================= page: accounts ================= */
 function pageAccounts(page){
-  page.append(pageHead("العملاء", "الأفراد والشركات والجهات الحكومية، وصنّاع القرار فيها.",
+  page.append(pageHead("العملاء", "الأفراد والشركات والجهات الحكومية، وصناع القرار فيها.",
     h("button", {class:"btn primary", type:"button", text:"+ عميل", onclick: () => formAccount()})));
   const search = h("input", {class:"field-in", type:"search", placeholder:"فلترة بالاسم أو الجوال أو صانع القرار…", value: ui.q, id:"accFilter", "aria-label":"فلترة العملاء"});
   search.addEventListener("input", () => { ui.q = search.value; clearTimeout(timers.q); timers.q = setTimeout(() => { render(true); const s = $("accFilter"); if (s){ s.focus(); s.setSelectionRange(s.value.length, s.value.length); } }, 250); });
@@ -1193,7 +1214,7 @@ function pageAccounts(page){
     return true;
   }).sort((x, y) => (accLastContact(y) || "").localeCompare(accLastContact(x) || "") || x.name.localeCompare(y.name, "ar"));
 
-  if (!list.length){ page.append(h("div", {class:"panel"}, h("div", {class:"empty-s", text: S.accounts.length ? (ui.owner !== "الكل" ? "لا يوجد عملاء مرتبطون بـ" + ui.owner + " بهذا الفلتر." : "لا يوجد عملاء مطابقون.") : "أضف أول عميل."}))); return; }
+  if (!list.length){ page.append(h("div", {class:"panel"}, h("div", {class:"empty-s", text: S.accounts.length ? (ui.owner !== "الكل" ? "لا يوجد عملاء مرتبطون ب" + ui.owner + " بهذا الفلتر." : "لا يوجد عملاء مطابقون.") : "أضف أول عميل."}))); return; }
   page.append(h("div", {class:"tbl-wrap"}, h("table", {class:"tbl"},
     h("thead", null, h("tr", null, ["العميل","صانع القرار","المسؤول","الجوال","الحالة","الفرص المفتوحة","القيمة","آخر تواصل"].map(t => h("th", {text: t})))),
     h("tbody", null, list.map(a => {
@@ -1219,12 +1240,12 @@ function pageContracts(page){
     .sort((a, b) => (b.contractDate || "").localeCompare(a.contractDate || ""));
   const total = list.reduce((a, d) => a + (Number(d.contractAmount) || 0), 0);
   const paid = list.reduce((a, d) => a + paidSum(d), 0);
-  page.append(pageHead("التعاقدات والتحصيل", "كل فرصة تنتقل هنا تلقائيًا عند «تم التعاقد».",
+  page.append(pageHead("التعاقدات والتحصيل", "كل فرصة تنتقل هنا تلقائيا عند «تم التعاقد».",
     h("button", {class:"btn", type:"button", text:"طباعة كشف التحصيل", onclick: () => window.print()})));
   page.append(h("div", {class:"filterbar no-print"}, ownerChips(o => S.deals.filter(d => d.stage === WON && ownsDeal(d, o)).length)));
   page.append(h("div", {class:"kpis"},
     h("div", {class:"kpi"}, h("span", {text:"إجمالي التعاقدات"}), h("b", {text: sar(total)}), h("small", {text: list.length + " تعاقد"})),
-    h("div", {class:"kpi"}, h("span", {text:"المحصّل"}), h("b", {text: sar(paid)}), h("small", {text: total ? Math.round(paid / total * 100) + "% من الإجمالي" : ""})),
+    h("div", {class:"kpi"}, h("span", {text:"المحصل"}), h("b", {text: sar(paid)}), h("small", {text: total ? Math.round(paid / total * 100) + "% من الإجمالي" : ""})),
     h("div", {class:"kpi"}, h("span", {text:"المتبقي"}), h("b", {text: sar(Math.max(0, total - paid))})),
     h("div", {class:"kpi"}, h("span", {text:"عقود بدفعات متأخرة"}), h("b", {style: list.filter(d => latePays(d).length).length ? "color:var(--bad)" : "", text: list.filter(d => latePays(d).length).length}))));
   if (!list.length){ page.append(h("div", {class:"panel"}, h("div", {class:"empty-s", text:"لا توجد تعاقدات بعد — اسحب أي فرصة إلى «تم التعاقد»."}))); return; }
@@ -1271,7 +1292,7 @@ function contractCard(d){
       h("span", {class:"pill " + status[1], text: status[0]}),
       h("div", {class:"c-figs"},
         h("div", null, "قيمة التعاقد", h("b", {text: sar(total)})),
-        h("div", null, "المحصّل", h("b", {text: sar(paid)})),
+        h("div", null, "المحصل", h("b", {text: sar(paid)})),
         h("div", null, "المتبقي", h("b", {text: sar(Math.max(0, total - paid))})),
         h("div", null, "أقرب استحقاق", h("b", {text: np ? fmtDate(np.due) + " · " + money(np.amount) : "—"})))),
     h("div", {class:"bar"}, h("span", {style:"width:" + pct + "%"})),
@@ -1280,13 +1301,13 @@ function contractCard(d){
       h("label", null, "تاريخ التعاقد", bind("deals", d.id, "contractDate", h("input", {type:"date", value: d.contractDate}), {evt:"change", render:true})),
       h("label", null, "طريقة السداد", bind("deals", d.id, "terms", h("select", null, TERMS.map(t => h("option", {value:t, text:t, selected: d.terms === t}))), {evt:"change", render:true}))),
     h("div", {style:"overflow-x:auto"}, h("table", {class:"pay"},
-      h("thead", null, h("tr", null, ["بيان الدفعة","المبلغ","الاستحقاق","سُدد","تاريخ السداد","الفاتورة",""].map(t => h("th", {text: t})))), payBody)),
+      h("thead", null, h("tr", null, ["بيان الدفعة","المبلغ","الاستحقاق","سدد","تاريخ السداد","الفاتورة",""].map(t => h("th", {text: t})))), payBody)),
     total && Math.abs(planned - total) > 1 ? h("div", {class:"c-warn", text:"مجموع الدفعات (" + money(planned) + ") لا يساوي قيمة التعاقد (" + money(total) + ")."}) : null,
     h("div", {class:"c-foot"},
       h("button", {class:"btn sm", type:"button", text:"+ دفعة", onclick: () => { const f = byId("deals", d.id);
         f.payments.push({id: uid("p"), label: "دفعة " + (f.payments.length + 1), amount: remainingOf(f), due: "", paid: false, paidDate: "", invoice: ""}); put("deals", f); render(true); }}),
       h("button", {class:"btn sm ghost", type:"button", text:"إعادة توليد الجدول", onclick: () => { const f = byId("deals", d.id);
-        if (!(Number(f.contractAmount) > 0)) return toast("أدخل قيمة التعاقد أولًا");
+        if (!(Number(f.contractAmount) > 0)) return toast("أدخل قيمة التعاقد أولا");
         f.payments = buildSchedule(Number(f.contractAmount), f.terms, f.contractDate, 50, 3); put("deals", f); render(true); }}),
       h("div", {class:"spacer"}),
       h("button", {class:"btn sm ghost", type:"button", text:"فتح الفرصة", onclick: () => openDrawer("deal", d.id)})));
@@ -1379,7 +1400,7 @@ function drawerDeal(dr, d){
         f.owners = i.value.split(/[،,]/).map(s => s.trim()).filter(Boolean); put("deals", f); }, 600); });
       return i; })()),
     prop("الأولوية", bind("deals", d.id, "priority", h("select", null, DEAL_PRI.map(p => h("option", {value:p, text:p, selected: d.priority === p}))), {evt:"change"})),
-    prop("أُنشئت", h("span", {class:"muted", style:"padding:5px 8px", text: d.createdAt ? fmtDate(d.createdAt) + " · " + ago(d.createdAt) : "—"})));
+    prop("أنشئت", h("span", {class:"muted", style:"padding:5px 8px", text: d.createdAt ? fmtDate(d.createdAt) + " · " + ago(d.createdAt) : "—"})));
 
   const body = h("div", {class:"dr-b"});
   const ins = dealInsight(d);
@@ -1394,14 +1415,14 @@ function drawerDeal(dr, d){
   }
   if (d.stage === WON){
     body.append(h("div", {class:"insight ok"}, h("b", {class:"tag", text:"تعاقد"}),
-      h("span", null, sar(d.contractAmount) + " · المحصّل " + sar(paidSum(d)) + " · ",
+      h("span", null, sar(d.contractAmount) + " · المحصل " + sar(paidSum(d)) + " · ",
         h("button", {class:"link", text:"فتح في التعاقدات", onclick: () => { ui.drawer = null; go("contracts"); }}))));
   }
   if (d.stage === LOST){
     body.append(h("div", {class:"props"}, prop("سبب عدم التعاقد", bind("deals", d.id, "reason", h("input", {value: d.reason})))));
   }
 
-  body.append(h("div", {class:"sec"}, h("h3", {text:"سجّل نشاط"}), logger(d.account, d.id)));
+  body.append(h("div", {class:"sec"}, h("h3", {text:"سجل نشاط"}), logger(d.account, d.id)));
 
   const tks = S.todos.filter(t => t.deal === d.id && !t.done);
   body.append(h("div", {class:"sec"}, h("h3", null, "المهام", h("span", {class:"muted", text: tks.length ? tks.length + " مفتوحة" : ""})),
@@ -1428,7 +1449,7 @@ function dealInsight(d){
   const acts = dealActs(d).filter(a => a.type !== "المرحلة").sort((a, b) => b.date.localeCompare(a.date));
   const last = acts[0];
   if (overdue(d)) return ["موعد «" + (d.next || "المتابعة") + "» كان " + fmtDate(d.nextDate) + " — " + dueLabel(d.nextDate) + ".", "bad"];
-  if (n >= COLD_BAD) return ["لا يوجد نشاط منذ " + n + " يومًا" + (last ? "؛ آخر نشاط: " + last.type + " (" + fmtDate(last.date) + ")" : "") + ". الفرصة بدأت تبرد — يُنصح بالتواصل.", "bad"];
+  if (n >= COLD_BAD) return ["لا يوجد نشاط منذ " + n + " يوما" + (last ? "؛ آخر نشاط: " + last.type + " (" + fmtDate(last.date) + ")" : "") + ". الفرصة بدأت تبرد — ينصح بالتواصل.", "bad"];
   if (n >= COLD_WARN) return ["الفرصة في مرحلة «" + STAGE_NAME[d.stage] + "» بدون نشاط منذ " + n + " أيام.", ""];
   if (!d.next) return ["لا يوجد إجراء قادم محدد لهذه الفرصة.", ""];
   return null;
@@ -1443,7 +1464,7 @@ function drawerAccount(dr, a){
   const last = accLastContact(a);
   const openDs = S.deals.filter(d => d.account === a.id && isOpen(d));
   if (last && days(last, today()) >= COLD_BAD && openDs.length) body.append(h("div", {class:"insight bad"}, h("b", {class:"tag", text:"تنبيه"}), h("span", {text:"آخر تواصل مع العميل كان " + ago(last) + " ولديه " + openDs.length + " فرص مفتوحة."})));
-  else if (!last) body.append(h("div", {class:"insight"}, h("b", {class:"tag", text:"تنبيه"}), h("span", {text:"لا يوجد تواصل مسجّل مع هذا العميل بعد."})));
+  else if (!last) body.append(h("div", {class:"insight"}, h("b", {class:"tag", text:"تنبيه"}), h("span", {text:"لا يوجد تواصل مسجل مع هذا العميل بعد."})));
 
   body.append(h("div", {class:"props"},
     prop("النوع", bind("accounts", a.id, "kind", h("select", null, h("option", {value:"", text:"غير محدد"}), KINDS.map(k => h("option", {value:k, text:k, selected: a.kind === k}))), {evt:"change", render:true})),
@@ -1454,7 +1475,7 @@ function drawerAccount(dr, a){
     prop("ملاحظات", bind("accounts", a.id, "notes", h("textarea", {rows:"2", value: a.notes, placeholder:"—"})))));
   // contacts
   const people = h("div", {class:"mini-list"});
-  if (!(a.contacts || []).length) people.append(h("div", {class:"empty-s", style:"padding:12px", text:"لم يُضف صانع قرار بعد."}));
+  if (!(a.contacts || []).length) people.append(h("div", {class:"empty-s", style:"padding:12px", text:"لم يضف صانع قرار بعد."}));
   (a.contacts || []).forEach(c => people.append(h("div", {class:"mini"}, h("span", {class:"avatar", text: initials(c.name)}),
     h("div", {class:"grow"}, h("b", {text: c.name}), h("small", {text: [c.title, c.phone, c.email].filter(Boolean).join(" · ")})),
     c.phone ? h("a", {class:"btn sm ghost", href:"tel:" + c.phone, text:"اتصال"}) : null,
@@ -1469,7 +1490,7 @@ function drawerAccount(dr, a){
     put("accounts", f); render(true);
   }}));
   people.append(pf);
-  body.append(h("div", {class:"sec"}, h("h3", null, "صنّاع القرار", h("button", {class:"btn ghost sm", type:"button", text:"+ شخص", onclick: () => { pf.hidden = false; pn.focus(); }})),
+  body.append(h("div", {class:"sec"}, h("h3", null, "صناع القرار", h("button", {class:"btn ghost sm", type:"button", text:"+ شخص", onclick: () => { pf.hidden = false; pn.focus(); }})),
     people));
 
   // deals
@@ -1479,7 +1500,7 @@ function drawerAccount(dr, a){
       h("div", {class:"grow"}, h("b", {text: d.title}), h("small", {text: [d.service, d.value ? sar(d.value) : "", d.stage === WON ? "تعاقد " + sar(d.contractAmount) : ""].filter(Boolean).join(" · ")})),
       stagePill(d.stage)))) : h("div", {class:"empty-s", text:"لا توجد فرص."})));
 
-  body.append(h("div", {class:"sec"}, h("h3", {text:"سجّل نشاط"}), logger(a.id, "")));
+  body.append(h("div", {class:"sec"}, h("h3", {text:"سجل نشاط"}), logger(a.id, "")));
 
   const tks = S.todos.filter(t => !t.done && (t.account === a.id || ds.some(d => d.id === t.deal)));
   body.append(h("div", {class:"sec"}, h("h3", {text:"المهام"}),
@@ -1489,7 +1510,7 @@ function drawerAccount(dr, a){
 
   const foot = h("div", {class:"dr-foot"},
     h("button", {class:"btn danger sm", type:"button", text: ui.confirmDel === a.id ? "تأكيد الحذف؟" : "حذف العميل", onclick: () => {
-      if (ds.length) return toast("احذف فرص العميل أولًا أو انقلها");
+      if (ds.length) return toast("احذف فرص العميل أولا أو انقلها");
       if (ui.confirmDel !== a.id){ ui.confirmDel = a.id; render(true); return; }
       remove("accounts", a.id); S.acts.filter(x => x.account === a.id).forEach(x => remove("acts", x.id));
       ui.drawer = null; ui.confirmDel = null; toast("تم حذف العميل"); render(true);
@@ -1534,8 +1555,8 @@ function ensureAccount(name, kind, acquired){
 function formDeal(pre){
   pre = pre || {};
   formModal("فرصة جديدة", [
-    {key:"account", label:"العميل", list:"dl-accounts", req:true, value: pre.account || "", hint:"اختر عميلًا موجودًا أو اكتب اسمًا جديدًا"},
-    {key:"kind", label:"نوع العميل (إن كان جديدًا)", type:"select", options: [["", "—"], ...KINDS.map(k => [k, k])]},
+    {key:"account", label:"العميل", list:"dl-accounts", req:true, value: pre.account || "", hint:"اختر عميلا موجودا أو اكتب اسما جديدا"},
+    {key:"kind", label:"نوع العميل (إن كان جديدا)", type:"select", options: [["", "—"], ...KINDS.map(k => [k, k])]},
     {key:"title", label:"الموضوع", req:true, wide:true, ph:"مثال: قضية تعويض، تأسيس شركة، رعاية سنوية"},
     {key:"service", label:"نوع الخدمة", list:"dl-services"},
     {key:"value", label:"القيمة المتوقعة (ر.س)", type:"number"},
@@ -1567,7 +1588,7 @@ function formAccount(){
     {key:"acquired", label:"عميل مستقطب من تطوير الأعمال", type:"check"}
   ], "إضافة العميل", v => {
     if (!v.name) return false;
-    if (S.accounts.some(a => a.name === v.name)){ toast("العميل موجود مسبقًا"); return false; }
+    if (S.accounts.some(a => a.name === v.name)){ toast("العميل موجود مسبقا"); return false; }
     const a = add("accounts", {id: uid("ac"), name: v.name, kind: v.kind, phone: v.phone, email: v.email, acquired: v.acquired, notes: "",
       contacts: v.cname ? [{id: uid("p"), name: v.cname, title: v.ctitle, phone: "", email: ""}] : [], createdAt: nowISO()});
     toast("تمت إضافة العميل");
@@ -1597,7 +1618,7 @@ function formAct(){
     {key:"text", label:"التفاصيل", type:"textarea", wide:true}
   ], "تسجيل", v => {
     const a = S.accounts.find(x => x.name === v.account);
-    if (!a){ toast("اختر عميلًا من القائمة"); return false; }
+    if (!a){ toast("اختر عميلا من القائمة"); return false; }
     const open = S.deals.filter(d => d.account === a.id && isOpen(d));
     add("acts", {id: uid("a"), type: v.type, text: v.text, date: v.date || today(), account: a.id, deal: open.length === 1 ? open[0].id : "", createdAt: nowISO()});
     toast("تم تسجيل النشاط"); render(true);
@@ -1625,7 +1646,7 @@ function runSearch(){
     });
     const ows = owners().filter(o => match(o)).map(o => ({t: "عملاء " + o, s: S.accounts.filter(a => ownsAcc(a, o)).length + " عميل · " + S.deals.filter(d => isOpen(d) && ownsDeal(d, o)).length + " فرصة مفتوحة",
       go: () => { ui.owner = o; try { localStorage.setItem("crm.owner", o); } catch (e) {} ui.drawer = null; go("accounts"); }}));
-    groups.push(["المسؤولون", ows], ["العملاء", accs], ["صنّاع القرار", ppl]);
+    groups.push(["المسؤولون", ows], ["العملاء", accs], ["صناع القرار", ppl]);
     groups.push(["الفرص", S.deals.filter(d => match(d.title) || match(d.service) || match(d.next) || match(d.desc)).map(d => ({t: d.title, s: accName(d.account) + " · " + STAGE_NAME[d.stage], go: () => openDrawer("deal", d.id)}))]);
     groups.push(["المهام", S.todos.filter(t => match(t.title)).map(t => ({t: t.title, s: (t.done ? "منجزة" : (t.due ? dueLabel(t.due) : "بدون تاريخ")) + (t.account ? " · " + accName(t.account) : ""), go: () => go("tasks")}))]);
     groups.push(["النشاطات", S.acts.filter(a => match(a.text)).slice(0, 8).map(a => ({t: a.type + " — " + accName(a.account), s: fmtDate(a.date) + " · " + a.text, go: () => a.deal ? openDrawer("deal", a.deal) : openDrawer("account", a.account)}))]);
@@ -1641,7 +1662,7 @@ function runSearch(){
       palRes.append(b);
     });
   });
-  if (!palItems.length) palRes.append(h("div", {class:"empty-s", text: q ? "لا توجد نتائج لـ «" + q + "»" : "ابدأ بالكتابة للبحث"}));
+  if (!palItems.length) palRes.append(h("div", {class:"empty-s", text: q ? "لا توجد نتائج ل «" + q + "»" : "ابدأ بالكتابة للبحث"}));
   palSel = 0;
 }
 palIn.addEventListener("input", runSearch);
@@ -1687,7 +1708,7 @@ document.addEventListener("keydown", e => {
 (async () => {
   try { db = await (window.claude && window.claude.use ? window.claude.use("db") : null); } catch (e) { db = null; }
   if (!db){ setSync("غير متصل — لا يمكن الحفظ في هذا العرض"); loaded = true; render(true); return; }
-  live = true; setSync("متصل — التعديلات تُحفظ تلقائيًا");
+  live = true; setSync("متصل — التعديلات تحفظ تلقائيا");
   let waiting = 4;
   ["accounts","deals","acts","todos"].forEach(col => {
     let first = true;
@@ -1702,4 +1723,5 @@ document.addEventListener("keydown", e => {
 render(true);
 </script>
 
+<a id="pf-pill" href="../../#work" style="position:fixed;bottom:14px;left:14px;z-index:99999;background:#070b16;color:#fff;font:600 13px/1.4 'IBM Plex Sans Arabic',system-ui,sans-serif;padding:9px 14px;border-radius:999px;text-decoration:none;box-shadow:0 6px 20px rgba(0,0,0,.3);border:1px solid #d09a6c;direction:rtl">نسخة تجريبية ببيانات وهمية، رجوع للموقع</a>
 </body></html>

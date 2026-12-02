@@ -1,165 +1,93 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ar" dir="rtl">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Mohammed Alibrahim · Portfolio</title>
-<meta name="description" content="Business development portfolio: open-source tools, AI workflows, and web projects built by Mohammed Alibrahim.">
+<title>محمد البراهيم | مستشار تطوير أعمال</title>
+<meta name="description" content="مستشار تطوير أعمال مستقل: منظومات استقطاب العملاء، استراتيجية وتصميم العروض، المنافسات، والأنظمة والأتمتة.">
+<meta property="og:title" content="محمد البراهيم | مستشار تطوير أعمال">
+<meta property="og:description" content="مستشار تطوير أعمال مستقل: منظومات استقطاب العملاء، استراتيجية وتصميم العروض، المنافسات، والأنظمة والأتمتة.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#070b16">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Sans+Arabic:wght@400;600&display=swap" rel="stylesheet">
-<style>
-:root{--navy:#0f1a3d;--gold:#c8a05a;--ink:#1c2233;--muted:#5b6478;--line:#e4e7ee;--bg:#f7f8fb}
-*{box-sizing:border-box}
-body{margin:0;font-family:"IBM Plex Sans","IBM Plex Sans Arabic",system-ui,sans-serif;color:var(--ink);background:var(--bg);line-height:1.6}
-a{color:inherit}
-header{background:var(--navy);color:#fff;padding:64px 24px 56px}
-.wrap{max-width:1040px;margin:0 auto}
-.kicker{color:var(--gold);font-weight:600;letter-spacing:.14em;font-size:12px;text-transform:uppercase}
-h1{font-size:clamp(30px,5vw,44px);margin:10px 0 8px;line-height:1.15}
-.lead{max-width:680px;color:#cfd5e6;font-size:17px;margin:0}
-.ar{font-family:"IBM Plex Sans Arabic",sans-serif;direction:rtl;color:#aab3cc;margin-top:14px;font-size:15px}
-.links{margin-top:26px;display:flex;gap:10px;flex-wrap:wrap}
-.btn{display:inline-block;padding:10px 16px;border-radius:8px;text-decoration:none;font-weight:600;font-size:14px;border:1px solid rgba(255,255,255,.25)}
-.btn.gold{background:var(--gold);color:var(--navy);border-color:var(--gold)}
-.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:14px;margin:-30px auto 0;max-width:1040px;padding:0 24px}
-.stat{background:#fff;border:1px solid var(--line);border-radius:12px;padding:18px}
-.stat b{display:block;font-size:26px;color:var(--navy)}
-.stat span{color:var(--muted);font-size:13px}
-main{padding:48px 24px 72px}
-h2{font-size:22px;margin:0 0 6px}
-.sub{color:var(--muted);margin:0 0 22px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:18px}
-.card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:22px;display:flex;flex-direction:column}
-.tag{font-size:11px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--gold)}
-.card h3{margin:6px 0 8px;font-size:18px}
-.card p{margin:0 0 14px;color:var(--muted);font-size:14.5px;flex:1}
-.chips{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:16px}
-.chip{font-size:12px;background:var(--bg);border:1px solid var(--line);border-radius:20px;padding:2px 10px;color:var(--muted)}
-.actions{display:flex;gap:8px}
-.actions a{font-size:13.5px;font-weight:600;text-decoration:none;padding:8px 12px;border-radius:8px;border:1px solid var(--line)}
-.actions a.primary{background:var(--navy);color:#fff;border-color:var(--navy)}
-.soon{margin-top:40px;background:#fff;border:1px dashed var(--line);border-radius:14px;padding:22px}
-.soon ul{margin:8px 0 0;padding-left:18px;color:var(--muted)}
-footer{border-top:1px solid var(--line);padding:24px;text-align:center;color:var(--muted);font-size:13px}
-</style>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
+<style>body{font-family:"IBM Plex Sans Arabic",system-ui,sans-serif}</style>
 </head>
 <body>
-<header>
-  <div class="wrap">
-    <div class="kicker">Portfolio · Riyadh, Saudi Arabia</div>
-    <h1>Mohammed Alibrahim</h1>
-    <p class="lead">Business Development Manager in legal and consulting services. I build the tools behind the growth work: prospecting systems, client-facing web tools, internal platforms, and AI workflows.</p>
-    <p class="ar">مطور أعمال في القطاع القانوني والاستشاري. هنا نسخ مفتوحة المصدر من الأدوات والأنظمة التي بنيتها، بدون أي بيانات عملاء.</p>
-    <div class="links">
-      <a class="btn gold" href="https://www.linkedin.com/in/mohammed-al-ibrahim-0b7192275/">LinkedIn</a>
-      <a class="btn" href="https://github.com/m-alibrahim">GitHub</a>
-      <a class="btn" href="mailto:m.alibrahim.ksa@gmail.com">Email</a>
-    </div>
-  </div>
-</header>
+<a class="skip" href="#main">انتقل إلى المحتوى</a>
+<div class="prog" aria-hidden="true"></div>
+<header class="bar"><div class="wrap">
+<a class="brand" href="#top"><strong>محمد البراهيم</strong><span>مستشار تطوير أعمال</span></a>
+<nav class="links" aria-label="القائمة"><a href="#about">عني</a><a href="#system">منظومة الاستقطاب</a><a href="#services">الخدمات</a><a href="#work">الأعمال</a><a href="#faq">أسئلة شائعة</a><a href="library/">المكتبة</a></nav>
+<a class="lang" href="en/" lang="en">English</a>
+<a class="btn primary small" href="#book">احجز استشارة</a>
+</div></header>
 
-<div class="stats">
-  <div class="stat"><b>63%</b><span>revenue growth contributed to at a law firm</span></div>
-  <div class="stat"><b>35,000+</b><span>outbound messages, 4% converted to qualified leads</span></div>
-  <div class="stat"><b>27</b><span>government tender proposals on Etimad</span></div>
-  <div class="stat"><b>6+ yrs</b><span>in B2B and B2G business development</span></div>
+<main id="main">
+<section class="hero" id="top"><div class="wrap">
+<div class="herogrid"><div class="herotext">
+<p class="me"><img src="assets/mohammed.jpg" width="72" height="72" alt="صورة محمد البراهيم"><span><strong>محمد البراهيم</strong>مستشار تطوير أعمال</span></p>
+<h1>عملاء جدد لشركتك، بنظام يعمل كل يوم.</h1>
+<p class="sub">مستشار تطوير أعمال مستقل. أساعد الشركات على بناء منظومة لاستقطاب العملاء، وتطوير عروضها، والاستعداد لمنافساتها.</p>
+<div class="cta"><a class="btn primary" href="#book">احجز استشارة</a><a class="btn ghost" href="https://wa.me/966595521229?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D9%88%D8%B5%D9%84%D8%AA%20%D8%A5%D9%84%D9%8A%D9%83%20%D9%85%D9%86%20%D9%85%D9%88%D9%82%D8%B9%D9%83%20%D9%88%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%AE%D8%AF%D9%85%D8%A7%D8%AA%D9%83."><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M21 11.5a8.5 8.5 0 0 1-12.7 7.400L3 20.500l1.500-5.100A8.500 8.500 0 1 1 21 11.500z" fill="none" stroke="currentColor" stroke-width="1.800" stroke-linejoin="round"/><path d="M9 9.500c0 3 2.500 5.500 5.500 5.500" fill="none" stroke="currentColor" stroke-width="1.800" stroke-linecap="round"/></svg>واتساب</a></div>
+</div></div>
+<dl class="stats"><div class="stat"><dt><span class="num" data-n="63" data-pre="" data-suf="%">63%</span></dt><dd>نمو في إيرادات شركة ساهمت في تحقيقه</dd></div><div class="stat"><dt><span class="num" data-n="27" data-pre="" data-suf="">27</span></dt><dd>عرضا فنيا وماليا لمنافسات حكومية</dd></div><div class="stat"><dt><span class="num" data-n="35000" data-pre="+" data-suf="">+35,000</span></dt><dd>رسالة تواصل ضمن حملات استقطاب العملاء</dd></div><div class="stat"><dt><span class="num" data-n="40" data-pre="" data-suf="%">40%</span></dt><dd>زيادة في إيرادات وحدة أعمال بعد إطلاق خدمة جديدة</dd></div></dl>
+</div></section>
+
+<section id="about" class="about"><div class="wrap two">
+<h2>عني</h2>
+<div class="prose"><p>مستشار تطوير أعمال، عملت مع شركات في قطاعات المحاماة والاستشارات والتوظيف، ومع عملاء من القطاعين الخاص والحكومي.</p><p>أجمع بين خبرة تطوير الأعمال ودراسة الذكاء الاصطناعي، وهذا يساعدني على تحويل التوصيات إلى أنظمة وأدوات تعمل فعليا لدى العميل.</p><ul class="creds"><li>ماجستير الذكاء الاصطناعي (قيد الدراسة)</li><li>شهادة المهندس القانوني من هارفي</li><li>دورات أكاديمية أنثروبيك في الذكاء الاصطناعي</li></ul></div>
+</div></section>
+
+<section class="pain"><div class="wrap two">
+<h2>تحديات تواجه كثيرا من الشركات</h2>
+<div><ul class="quotes"><li>أغلب عملائنا يأتون عن طريق العلاقات والتوصيات، ونحتاج قنوات أخرى للوصول إلى عملاء جدد.</li><li>نتواصل مع عدد كبير من العملاء المحتملين، لكن نسبة التجاوب ضعيفة.</li><li>خدماتنا جيدة، لكن طريقة عرضها وتسعيرها تحتاج إلى وضوح أكثر.</li><li>نشارك في منافسات ولا نحقق النتائج التي نتوقعها.</li><li>متابعة الفرص تعتمد على اجتهاد الأفراد أكثر من اعتمادها على نظام.</li></ul><p class="end">معالجة هذه التحديات تبدأ ببناء نظام واضح لتطوير الأعمال، وهذا ما أقدمه.</p></div>
+</div></section>
+
+<section class="system" id="system"><div class="wrap">
+<div class="headpic"><div class="head"><h2>منظومة استقطاب العملاء</h2><p>خمس مراحل تبدأ بفهم السوق وتنتهي باجتماعات مع عملاء محتملين. تناسب الشركات والمستشارين المستقلين وأصحاب المكاتب.</p></div></div>
+<div class="horizon" aria-hidden="true"></div>
+<ol class="route"><li style="--i:0"><i class="dot" aria-hidden="true"></i><span class="step-n">1</span><h3>دراسة السوق</h3><p>فهم السوق المستهدف والمنافسين وما يبحث عنه العملاء.</p></li><li style="--i:1"><i class="dot" aria-hidden="true"></i><span class="step-n">2</span><h3>تحديد العميل المثالي</h3><p>تحديد القطاعات والشركات وصناع القرار الأنسب لخدماتك.</p></li><li style="--i:2"><i class="dot" aria-hidden="true"></i><span class="step-n">3</span><h3>جمع البيانات</h3><p>بناء قائمة دقيقة بالجهات المستهدفة ووسائل التواصل معها.</p></li><li style="--i:3"><i class="dot" aria-hidden="true"></i><span class="step-n">4</span><h3>نظام الإرسال التلقائي</h3><p>إعداد رسائل مناسبة لكل شريحة، وإرسالها ومتابعتها بشكل آلي.</p></li><li style="--i:4"><i class="dot" aria-hidden="true"></i><span class="step-n">5</span><h3>تحليل الحملات</h3><p>قياس النتائج وتحسين الحملات بناء عليها.</p></li><li class="goal" style="--i:5"><i class="dot" aria-hidden="true"></i><span class="step-n">النتيجة</span><h3>اجتماعات مع عملاء محتملين مناسبين لخدماتك.</h3></li></ol>
+</div></section>
+
+<section id="services"><div class="wrap">
+<div class="head"><h2>الخدمات</h2><p>أربع خدمات يمكن طلب كل منها منفردة أو ضمن مشروع واحد.</p></div>
+<ul class="svcs"><li class="svc"><div class="sv-h"><span class="ic"><svg viewBox="0 0 32 32" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="16" cy="16" r="11"/><path d="m21 11-3 7-7 3 3-7 7-3z"/></svg></span><div><h3>استراتيجية تطوير الأعمال وتصميم العروض</h3><p class="line">تحديد اتجاه النمو المناسب للشركة، وتحويل خدماتها إلى عروض واضحة.</p></div></div><div class="sv-b"><p class="k">ما تستلمه</p><ul class="gets"><li>خطة نمو قابلة للقياس</li><li>باقات خدمات بنطاق وسعر واضحين</li><li>مؤشرات متابعة للإدارة</li></ul><a class="ex" href="#w-client-needs-questionnaire"><span>مثال من أعمالي</span>استبيان الاحتياج السنوي</a></div></li><li class="svc"><div class="sv-h"><span class="ic"><svg viewBox="0 0 32 32" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="11" r="4.500"/><path d="M3 26c0-5 4-8 9-8s9 3 9 8"/><path d="M21 7.500a4.500 4.500 0 0 1 0 8.500M24 19c2.500 1 5 3.500 5 7"/></svg></span><div><h3>استقطاب العملاء</h3><p class="line">منظومة متكاملة تبدأ بدراسة السوق وتنتهي باجتماعات مع العملاء.</p></div></div><div class="sv-b"><p class="k">ما تستلمه</p><ul class="gets"><li>قائمة مستهدفين مبنية على بحث</li><li>رسائل وحملات تعمل بشكل آلي</li><li>تقرير بالنتائج وفرص التحسين</li></ul><a class="ex" href="#w-cold-calling-system"><span>مثال من أعمالي</span>نظام الاتصال البارد</a></div></li><li class="svc"><div class="sv-h"><span class="ic"><svg viewBox="0 0 32 32" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3h11l6 6v20H8z"/><path d="M19 3v6h6M12 15h9M12 20h9M12 25h5"/></svg></span><div><h3>العروض والمنافسات</h3><p class="line">إعداد العروض الفنية والمالية ومراجعتها قبل التقديم.</p></div></div><div class="sv-b"><p class="k">ما تستلمه</p><ul class="gets"><li>عرض فني ومالي متكامل</li><li>مصفوفة التزام بمتطلبات الكراسة</li><li>مراجعة العرض قبل التقديم</li></ul><a class="ex" href="#w-claude-skills"><span>مثال من أعمالي</span>مهارات ذكاء اصطناعي للعروض والمنافسات</a></div></li><li class="svc"><div class="sv-h"><span class="ic"><svg viewBox="0 0 32 32" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="16" cy="16" r="4"/><path d="M16 3v4M16 25v4M3 16h4M25 16h4M6.800 6.800l2.800 2.800M22.400 22.400l2.800 2.800M25.200 6.800l-2.800 2.800M9.600 22.400l-2.800 2.800"/></svg></span><div><h3>الأنظمة والأتمتة</h3><p class="line">أنظمة وأدوات تناسب طبيعة عمل الفريق وتختصر الأعمال المتكررة.</p></div></div><div class="sv-b"><p class="k">ما تستلمه</p><ul class="gets"><li>نظام لمتابعة العملاء والفرص</li><li>نماذج استقبال وأدوات للعملاء</li><li>أدوات ذكاء اصطناعي للعمل اليومي</li></ul><a class="ex" href="#w-bd-pipeline-tracker"><span>مثال من أعمالي</span>نظام متابعة عملاء تطوير الأعمال</a></div></li></ul>
+<div class="startbox"><div class="head"><h2>ابدأ بخطوة صغيرة</h2><p>لمن يفضل البدء بنطاق محدود قبل الالتزام بمشروع كامل.</p></div><ul class="starts"><li><span class="ic sm"><svg viewBox="0 0 32 32" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 4v8a6 6 0 0 0 12 0V4"/><path d="M13 18v3a6 6 0 0 0 12 0v-3"/><circle cx="25" cy="15" r="3"/></svg></span><h3>تشخيص تطوير الأعمال</h3><p>مراجعة لطريقة الوصول إلى العملاء والعروض وآلية المتابعة، تنتهي بتقرير يحدد الأولويات وخطوات تنفيذها.</p><a class="tlink" href="#book">احجز استشارة<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a></li><li><span class="ic sm"><svg viewBox="0 0 32 32" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3h11l6 6v20H8z"/><path d="m12 19 3 3 6-7"/></svg></span><h3>مراجعة عرض منافسة</h3><p>مراجعة العرض الفني والمالي مقابل متطلبات كراسة الشروط قبل التقديم، مع ملاحظات لتحسينه.</p><a class="tlink" href="#book">احجز استشارة<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a></li></ul></div>
+</div></section>
+
+<section id="work" class="work"><div class="wrap">
+<div class="head row"><div><h2>الأعمال</h2><p>نماذج من أعمال سابقة، معروضة ببيانات وهمية حفاظا على خصوصية العملاء.</p></div>
+<div class="arrows"><button type="button" data-dir="-1" aria-label="السابق"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button><button type="button" data-dir="1" aria-label="التالي"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div></div>
 </div>
+<ul class="rail" tabindex="0"><li class="card" id="w-bd-pipeline-tracker"><div class="vis"><img src="assets/shots/bd-pipeline-tracker.jpg" width="1200" height="750" loading="lazy" alt="لقطة من نظام متابعة عملاء تطوير الأعمال"></div><div class="body"><span class="tag">نظام داخلي</span><h3>نظام متابعة عملاء تطوير الأعمال</h3><dl><dt>المشكلة</dt><dd>الفرص موزعة بين جداول ومحادثات، والمتابعة تعتمد على ذاكرة كل موظف، فتبرد فرص جيدة لأن أحدا لم يتصل.</dd><dt>ما بنيته</dt><dd>نظام واحد للعملاء والفرص والمهام والتحصيل، يعرض كل صباح ما يحتاج متابعة اليوم.</dd></dl><a class="tlink" href="projects/bd-pipeline-tracker/">جرب النسخة التجريبية<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div></li><li class="card" id="w-eligibility-checker"><div class="vis"><img src="assets/shots/eligibility-checker.jpg" width="1200" height="750" loading="lazy" alt="لقطة من حملة قانونية مع فاحص أهلية"></div><div class="body"><span class="tag">حملة استقطاب</span><h3>حملة قانونية مع فاحص أهلية</h3><dl><dt>المشكلة</dt><dd>تغيير تنظيمي فتح باب مطالبة محددة المدة، والمكالمات تنهال بالسؤال نفسه: هل يشملني؟</dd><dt>ما بنيته</dt><dd>فاحص يجيب العميل المحتمل خلال دقيقة، ويحول للفريق الحالات المؤهلة فقط.</dd></dl><a class="tlink" href="projects/eligibility-checker/">جرب النسخة التجريبية<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div></li><li class="card" id="w-claude-skills"><div class="vis"><div class="tree" aria-hidden="true"><p class="tree-h">claude-skills/</p><ul><li class="d">case-file-builder/</li><li class="f">SKILL.md</li><li class="f">references/</li><li class="d">proposal-methodology/</li><li class="f">SKILL.md</li><li class="d">redact-sensitive-info/</li><li class="f">SKILL.md</li></ul></div></div><div class="body"><span class="tag">أتمتة بالذكاء الاصطناعي</span><h3>مهارات ذكاء اصطناعي للعروض والمنافسات</h3><dl><dt>المشكلة</dt><dd>إعداد عرض لمنافسة يأخذ أياما من القراءة والنسخ والتنسيق، وبند واحد يفوت قد يسقط العرض.</dd><dt>ما بنيته</dt><dd>مهارة تقرأ الكراسة وتبني مصفوفة الالتزام والتسعير، وتخرج ملف العرض والعرض التقديمي.</dd></dl><a class="tlink" href="https://github.com/m-alibrahim/portfolio/tree/main/projects/claude-skills">اعرض الملفات<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div></li><li class="card" id="w-cold-calling-system"><div class="vis"><img src="assets/shots/cold-calling-system.jpg" width="1200" height="750" loading="lazy" alt="لقطة من نظام الاتصال البارد"></div><div class="body"><span class="tag">استقطاب عملاء</span><h3>نظام الاتصال البارد</h3><dl><dt>المشكلة</dt><dd>المندوب يتصل بأسماء لا يعرف عنها شيئا، فيبدأ كل مكالمة بالجملة نفسها ويغلق الخط.</dd><dt>ما بنيته</dt><dd>بطاقة لكل مكالمة فيها خلفية صانع القرار وسبب التواصل ونقاط الحديث.</dd></dl><a class="tlink" href="projects/cold-calling-system/">جرب النسخة التجريبية<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div></li><li class="card" id="w-recruitment-dream-100-toolkit"><div class="vis"><div class="tree" aria-hidden="true"><p class="tree-h">recruitment-dream-100-toolkit/</p><ul><li class="d">skills/</li><li class="f">recruitment-dream-100/</li><li class="f">dream-100-market-map/</li><li class="f">dream-100-contact-finder/</li><li class="f">dream-100-outreach/</li><li class="d">README.md</li></ul></div></div><div class="body"><span class="tag">أتمتة بالذكاء الاصطناعي</span><h3>حزمة استهداف 100 عميل</h3><dl><dt>المشكلة</dt><dd>شركات التوظيف تراسل قوائم عامة برسالة واحدة، وبناء قائمة دقيقة يدويا يأخذ أسابيع.</dd><dt>ما بنيته</dt><dd>سلسلة مهارات تبدأ من موقع الشركة وتنتهي بمئة شركة مستهدفة وصناع قرارها ورسائل لكل واحدة.</dd></dl><a class="tlink" href="https://github.com/m-alibrahim/portfolio/tree/main/projects/recruitment-dream-100-toolkit">اعرض الملفات<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div></li><li class="card" id="w-client-needs-questionnaire"><div class="vis"><img src="assets/shots/client-needs-questionnaire.jpg" width="1200" height="750" loading="lazy" alt="لقطة من استبيان الاحتياج السنوي"></div><div class="body"><span class="tag">أداة للعميل</span><h3>استبيان الاحتياج السنوي</h3><dl><dt>المشكلة</dt><dd>عروض الرعاية السنوية تسعر بالتخمين، فتخرج غالية لا تقبل أو رخيصة يخسر فيها المكتب.</dd><dt>ما بنيته</dt><dd>استبيان يقدر فيه العميل حاجته من كل خدمة، ويبنى العرض على أرقامه هو.</dd></dl><a class="tlink" href="projects/client-needs-questionnaire/">جرب النسخة التجريبية<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div></li><li class="card" id="w-client-intake"><div class="vis"><img src="assets/shots/client-intake.jpg" width="1200" height="750" loading="lazy" alt="لقطة من ملف استقبال العميل"></div><div class="body"><span class="tag">أتمتة</span><h3>ملف استقبال العميل</h3><dl><dt>المشكلة</dt><dd>بعد المكالمة الأولى يطارد الفريق العميل أياما ليستكمل التفاصيل والمستندات.</dd><dt>ما بنيته</dt><dd>أداة تحول هوامش المكالمة إلى ملف مرتب يكمله العميل بنفسه، مع رسالة جاهزة للإرسال.</dd></dl><a class="tlink" href="projects/client-intake/">جرب النسخة التجريبية<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div></li><li class="card" id="w-candidate-evaluation"><div class="vis"><img src="assets/shots/candidate-evaluation.jpg" width="1200" height="750" loading="lazy" alt="لقطة من منصة تقييم المرشحين"></div><div class="body"><span class="tag">نظام داخلي</span><h3>منصة تقييم المرشحين</h3><dl><dt>المشكلة</dt><dd>بعد المقابلات يبقى القرار انطباعات متفرقة، ولا توجد مقارنة عادلة بين المرشحين.</dd><dt>ما بنيته</dt><dd>تقييم مستقل من كل مقيم على معايير موحدة، وصفحة تقارن النتائج وتصدر تقريرا.</dd></dl><a class="tlink" href="projects/candidate-evaluation/">جرب النسخة التجريبية<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div></li><li class="card" id="w-rawaj-website"><div class="vis"><img src="assets/shots/rawaj-website.jpg" width="1200" height="750" loading="lazy" alt="لقطة من موقع رواج للورود والهدايا"></div><div class="body"><span class="tag">مشروع شخصي</span><h3>موقع رواج للورود والهدايا</h3><dl><dt>المشكلة</dt><dd>متجر يبيع عبر تطبيقات التوصيل فقط، بلا واجهة خاصة ولا قناة لطلبات الشركات.</dd><dt>ما بنيته</dt><dd>موقع كامل بهوية موحدة: المتجر، والمناسبات، والاشتراكات، وقسم لهدايا الشركات.</dd></dl><a class="tlink" href="projects/rawaj-website/">جرب النسخة التجريبية<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div></li></ul>
+<div class="wrap"><a class="libband" href="library/"><strong>مكتبة النماذج</strong><span>نماذج لأنظمة وأدوات بنيتها في عملي. تصفح كل نموذج ببيانات وهمية، ثم خذ البرومبت وابن نسختك بهوية شركتك.</span></a></div>
+</section>
 
-<main class="wrap">
-  <h2>Projects</h2>
-  <p class="sub">Open-source versions of real work. Names, logos, and data from client engagements have been removed.</p>
+<section class="howsec"><div class="strip s-steps" aria-hidden="true"></div><div class="wrap two">
+<h2>كيف نعمل معا</h2>
+<ol class="how"><li><h3>جلسة تعريفية</h3><p>جلسة قصيرة للتعرف على وضع الشركة وأهدافها.</p></li><li><h3>مقترح مكتوب</h3><p>يوضح نطاق العمل والمخرجات والمدة والتكلفة قبل البدء.</p></li><li><h3>التنفيذ</h3><p>العمل مع فريقك، مع تحديثات منتظمة عن التقدم.</p></li><li><h3>التسليم</h3><p>تسليم المخرجات وشرح طريقة تشغيلها ليستمر العمل عليها.</p></li></ol>
+</div></section>
 
-  <div class="grid">
-    <article class="card">
-      <div class="tag">AI Workflow · Prospecting</div>
-      <h3>Recruitment Dream 100 Toolkit</h3>
-      <p>A chain of Claude skills that turns a recruitment agency's website into 100 target companies, ~300 decision-makers, and personalized multichannel outreach for each one.</p>
-      <div class="chips"><span class="chip">Claude Skills</span><span class="chip">Exa</span><span class="chip">Lemlist</span><span class="chip">Prompt design</span></div>
-      <div class="actions"><a class="primary" href="https://github.com/m-alibrahim/portfolio/tree/main/projects/recruitment-dream-100-toolkit">View toolkit</a></div>
-    </article>
+<section id="faq"><div class="wrap two">
+<h2>أسئلة شائعة</h2>
+<div class="faq"><details><summary>مع أي الشركات تعمل؟</summary><p>أعمل مع الشركات التي تقدم خدماتها لشركات أو جهات أخرى، مثل مكاتب المحاماة وشركات الاستشارات والخدمات المهنية والتقنية.</p></details><details><summary>هل تعمل مع الأفراد والمستقلين؟</summary><p>نعم، منظومة استقطاب العملاء تناسب المستشار المستقل وصاحب المكتب كما تناسب الشركة.</p></details><details><summary>كيف يبدأ العمل؟</summary><p>يبدأ بجلسة تعريفية يمكن حجزها من هذه الصفحة، يليها مقترح مكتوب يوضح نطاق العمل ومدته.</p></details><details><summary>كم يستغرق المشروع؟</summary><p>تختلف المدة بحسب الخدمة وحجم العمل، وتحدد في المقترح قبل البدء.</p></details><details><summary>كيف تحدد التكلفة؟</summary><p>حسب نطاق كل مشروع، وتصلك مكتوبة في المقترح قبل أي التزام.</p></details><details><summary>هل بياناتنا تبقى سرية؟</summary><p>نعم، الأعمال المعروضة هنا نماذج ببيانات وهمية، ولا تنشر بيانات أي عميل.</p></details></div>
+</div></section>
 
-    <article class="card">
-      <div class="tag">Client Tool · Sales</div>
-      <h3>Client Needs Questionnaire</h3>
-      <p>A bilingual questionnaire a firm sends to a prospect to estimate their annual service needs. Answers arrive by email automatically and feed directly into a tailored retainer proposal.</p>
-      <div class="chips"><span class="chip">HTML/JS</span><span class="chip">Bilingual AR/EN</span><span class="chip">Email automation</span></div>
-      <div class="actions"><a class="primary" href="projects/client-needs-questionnaire/">Live demo</a><a href="https://github.com/m-alibrahim/portfolio/tree/main/projects/client-needs-questionnaire">Source</a></div>
-    </article>
-
-    <article class="card">
-      <div class="tag">Internal Platform · HR</div>
-      <h3>Candidate Evaluation Platform</h3>
-      <p>A structured hiring tool: add candidates, collect scored evaluations from multiple interviewers, compare results, and export a PDF report. This demo stores data in your browser only.</p>
-      <div class="chips"><span class="chip">Web app</span><span class="chip">Scoring model</span><span class="chip">PDF export</span></div>
-      <div class="actions"><a class="primary" href="projects/candidate-evaluation/">Live demo</a><a href="https://github.com/m-alibrahim/portfolio/tree/main/projects/candidate-evaluation">Source</a></div>
-    </article>
-
-    <article class="card">
-      <div class="tag">Personal Venture · E-commerce</div>
-      <h3>Rawaj Flowers &amp; Gifts Website</h3>
-      <p>A full website for a flowers and gifts business: storefront, occasions, subscriptions, and a corporate gifting section.</p>
-      <div class="chips"><span class="chip">Web design</span><span class="chip">Arabic RTL</span><span class="chip">Brand</span></div>
-      <div class="actions"><a class="primary" href="projects/rawaj-website/">Visit site</a></div>
-    </article>
-
-    <article class="card">
-      <div class="tag">Client Tool · Legal Intake</div>
-      <h3>Client Intake Workflow</h3>
-      <p>Turns rough notes from a first client call into a case file the client completes themselves, with a summary, open questions, and a document checklist. Uses AI when run inside Claude; shows a worked example here.</p>
-      <div class="chips"><span class="chip">AI prompt design</span><span class="chip">Arabic RTL</span><span class="chip">Legal ops</span></div>
-      <div class="actions"><a class="primary" href="projects/client-intake/">Live demo</a><a href="https://github.com/m-alibrahim/portfolio/tree/main/projects/client-intake">Source</a></div>
-    </article>
-
-    <article class="card">
-      <div class="tag">Campaign Tool · Lead Generation</div>
-      <h3>Eligibility Checker</h3>
-      <p>A short self-assessment that tells a visitor in under a minute whether they may qualify for a service, then hands the answers to the team on WhatsApp. Built for a time-bound legal campaign.</p>
-      <div class="chips"><span class="chip">Campaign design</span><span class="chip">Lead capture</span><span class="chip">WhatsApp handoff</span></div>
-      <div class="actions"><a class="primary" href="projects/eligibility-checker/">Live demo</a><a href="https://github.com/m-alibrahim/portfolio/tree/main/projects/eligibility-checker">Source</a></div>
-    </article>
-
-    <article class="card">
-      <div class="tag">Strategy · Pricing</div>
-      <h3>Retainer Scoping &amp; Usage Control</h3>
-      <p>An interactive plan for moving annual legal retainers from open-ended to scoped: service tiers, usage limits, tracking, and the rollout plan. English with an Arabic switch.</p>
-      <div class="chips"><span class="chip">Service design</span><span class="chip">Bilingual</span><span class="chip">Change plan</span></div>
-      <div class="actions"><a class="primary" href="projects/retainer-scoping/">View plan</a></div>
-    </article>
-
-    <article class="card">
-      <div class="tag">Custom CRM · Sales Ops</div>
-      <h3>BD Pipeline Tracker</h3>
-      <p>A lightweight CRM for a business development team: accounts, opportunities by stage, activities, tasks, contracts, and collections. This demo saves to your browser.</p>
-      <div class="chips"><span class="chip">CRM design</span><span class="chip">Pipeline</span><span class="chip">Collections</span></div>
-      <div class="actions"><a class="primary" href="projects/bd-pipeline-tracker/">Live demo</a><a href="https://github.com/m-alibrahim/portfolio/tree/main/projects/bd-pipeline-tracker">Source</a></div>
-    </article>
-
-    <article class="card">
-      <div class="tag">Outbound · Sales</div>
-      <h3>Cold-Calling System</h3>
-      <p>A calling queue with a brief for every prospect: decision-maker background, buying signal, why it fits, and talk tips, plus call status tracking. Shown here with fictional sample leads.</p>
-      <div class="chips"><span class="chip">Prospect research</span><span class="chip">Call scripts</span><span class="chip">Tracking</span></div>
-      <div class="actions"><a class="primary" href="projects/cold-calling-system/">Live demo</a><a href="https://github.com/m-alibrahim/portfolio/tree/main/projects/cold-calling-system">Source</a></div>
-    </article>
-
-    <article class="card">
-      <div class="tag">AI Workflow · Legal &amp; Bids</div>
-      <h3>Claude Skills for Legal &amp; BD</h3>
-      <p>Three reusable skills: tender proposals from an RFP to Word and slides, client intake files with a Saudi legal reference, and true PDF redaction that handles Arabic text.</p>
-      <div class="chips"><span class="chip">Claude Skills</span><span class="chip">Etimad</span><span class="chip">Python</span></div>
-      <div class="actions"><a class="primary" href="https://github.com/m-alibrahim/portfolio/tree/main/projects/claude-skills">View skills</a></div>
-    </article>
-  </div>
-
-  <div class="soon">
-    <b>Coming next</b>
-    <ul>
-      <li>Benchmark for testing AI agents on Saudi legal questions</li>
-      <li>Market and competitive study samples</li>
-    </ul>
-  </div>
+<section id="book" class="book"><div class="strip s-door" aria-hidden="true"></div><div class="wrap two">
+<div><h2>احجز استشارة</h2><p class="lead">اختر يوما ووقتا يناسبك. المواعيد من الأحد إلى الخميس، من 10 صباحا إلى 4 عصرا بتوقيت الرياض، ومدة الجلسة 30 دقيقة.</p>
+<p class="or">أو راسلني مباشرة</p>
+<div class="cta"><a class="btn ghost" href="https://wa.me/966595521229?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D9%88%D8%B5%D9%84%D8%AA%20%D8%A5%D9%84%D9%8A%D9%83%20%D9%85%D9%86%20%D9%85%D9%88%D9%82%D8%B9%D9%83%20%D9%88%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%AE%D8%AF%D9%85%D8%A7%D8%AA%D9%83."><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M21 11.5a8.5 8.5 0 0 1-12.7 7.400L3 20.500l1.500-5.100A8.500 8.500 0 1 1 21 11.500z" fill="none" stroke="currentColor" stroke-width="1.800" stroke-linejoin="round"/><path d="M9 9.500c0 3 2.500 5.500 5.500 5.500" fill="none" stroke="currentColor" stroke-width="1.800" stroke-linecap="round"/></svg>واتساب</a><a class="btn ghost" href="https://www.linkedin.com/in/mohammed-al-ibrahim-0b7192275/">لينكدإن</a></div>
+<p class="addr"><a href="mailto:m.alibrahim.ksa@gmail.com">m.alibrahim.ksa@gmail.com</a></p></div>
+<div class="booking" id="booking" aria-live="polite"></div>
+</div></section>
 </main>
 
-<footer>© 2026 Mohammed Alibrahim · Projects are MIT-licensed unless noted.</footer>
+<footer><div class="wrap"><span>© 2026 محمد البراهيم</span><span class="sp"></span><a href="https://www.linkedin.com/in/mohammed-al-ibrahim-0b7192275/">لينكدإن</a><a href="https://wa.me/966595521229?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D9%88%D8%B5%D9%84%D8%AA%20%D8%A5%D9%84%D9%8A%D9%83%20%D9%85%D9%86%20%D9%85%D9%88%D9%82%D8%B9%D9%83%20%D9%88%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%AE%D8%AF%D9%85%D8%A7%D8%AA%D9%83.">واتساب</a><a href="mailto:m.alibrahim.ksa@gmail.com">البريد</a></div></footer>
+<a class="fab" href="https://wa.me/966595521229?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D9%88%D8%B5%D9%84%D8%AA%20%D8%A5%D9%84%D9%8A%D9%83%20%D9%85%D9%86%20%D9%85%D9%88%D9%82%D8%B9%D9%83%20%D9%88%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%AE%D8%AF%D9%85%D8%A7%D8%AA%D9%83." aria-label="واتساب"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M21 11.5a8.5 8.5 0 0 1-12.7 7.400L3 20.500l1.500-5.100A8.500 8.500 0 1 1 21 11.500z" fill="none" stroke="currentColor" stroke-width="1.800" stroke-linejoin="round"/><path d="M9 9.500c0 3 2.500 5.500 5.500 5.500" fill="none" stroke="currentColor" stroke-width="1.800" stroke-linecap="round"/></svg></a>
+<script>window.I18N={"submitWa": "أرسل الطلب على واتساب", "doneWa": "اكتمل طلبك تقريبا", "doneWaP": "فتحنا واتساب برسالة فيها الموعد المقترح {when}. اضغط إرسال هناك وسأؤكد لك الموعد.", "waReq": "السلام عليكم، أرغب في حجز استشارة.\nالاسم: {name}\nالموعد المقترح: {when} بتوقيت الرياض\nالموضوع: {topic}", "emailOpt": "البريد الإلكتروني (اختياري)", "loading": "جار تحميل المواعيد...", "pickDay": "اختر اليوم", "pickTime": "اختر الوقت", "none": "لا توجد مواعيد متاحة حاليا. راسلني على واتساب.", "fail": "تعذر تحميل المواعيد الآن. راسلني على واتساب وسأرتب لك موعدا.", "name": "الاسم", "email": "البريد الإلكتروني", "topic": "موضوع الاستشارة", "topicPh": "اكتب باختصار ما تريد مناقشته", "submit": "أكد الحجز", "sending": "جار الحجز...", "done": "تم الحجز", "doneP": "موعدك: {when}. وصلك تأكيد على بريدك، وسأرسل رابط الاجتماع قبل الموعد.", "taken": "هذا الموعد حجز للتو. اختر وقتا آخر.", "invalid": "تأكد من الاسم والبريد وموضوع الاستشارة.", "error": "لم يكتمل الحجز. حاول مرة أخرى أو راسلني على واتساب.", "too_many": "عدد المحاولات كبير. حاول لاحقا أو راسلني على واتساب.", "am": "ص", "pm": "م", "locale": "ar-SA-u-ca-gregory-nu-latn", "lang": "ar"};window.WA="https://wa.me/966595521229?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D9%88%D8%B5%D9%84%D8%AA%20%D8%A5%D9%84%D9%8A%D9%83%20%D9%85%D9%86%20%D9%85%D9%88%D9%82%D8%B9%D9%83%20%D9%88%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%AE%D8%AF%D9%85%D8%A7%D8%AA%D9%83.";</script>
+<script src="assets/site.js" defer></script>
 </body>
 </html>

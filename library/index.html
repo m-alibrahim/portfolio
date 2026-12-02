@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>مكتبة النماذج | محمد البراهيم</title>
+<meta name="description" content="نماذج لأنظمة وأدوات بنيتها في عملي. تصفح كل نموذج ببيانات وهمية، ثم خذ البرومبت وابن نسختك بهوية شركتك.">
+<meta name="theme-color" content="#070b16">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/site.css">
+<style>body{font-family:"IBM Plex Sans Arabic",system-ui,sans-serif}</style>
+</head>
+<body class="libpage">
+<a class="skip" href="#main">انتقل إلى المحتوى</a>
+<header class="bar on"><div class="wrap">
+<a class="brand" href="../"><strong>محمد البراهيم</strong><span>مستشار تطوير أعمال</span></a>
+<nav class="links" aria-label="القائمة"><a href="../">الصفحة الرئيسية</a><a href="../#services">الخدمات</a><a href="../#work">الأعمال</a></nav>
+<a class="lang" href="../en/library/" lang="en">English</a>
+<a class="btn primary small" href="../#book">احجز استشارة</a>
+</div></header>
+<main id="main"><div class="wrap">
+<div class="libhead"><div><h1>مكتبة النماذج</h1><p class="sub">نماذج لأنظمة وأدوات بنيتها في عملي. تصفح كل نموذج ببيانات وهمية، ثم خذ البرومبت وابن نسختك بهوية شركتك.</p></div></div>
+<form class="ask" id="ask" onsubmit="return false">
+<div><h2>عرفني بشركتك</h2><p>أجب عن هذه الأسئلة مرة واحدة، وتكتب إجاباتك تلقائيا داخل كل برومبت.</p><p class="logo">الشعار: أرفق ملف شعارك مع البرومبت عند لصقه.</p></div>
+<div class="fields">
+<label>اسم الشركة<input name="company" placeholder="مثال: شركة أفق" maxlength="80"></label>
+<label>القطاع<input name="sector" placeholder="مثال: محاماة، استشارات، تقنية" maxlength="80"></label>
+<label>اللون الأساسي للهوية<span class="colorrow"><input name="color" type="color" value="#0d1730"><output>#0d1730</output></span></label>
+<label>لغة النظام<select name="ui"><option>العربية</option><option>الإنجليزية</option><option>العربية والإنجليزية</option></select></label>
+</div></form>
+<p class="howto">الصق البرومبت في Claude أو أي مساعد ذكاء اصطناعي يبني التطبيقات، وأجب عن أسئلته.</p>
+<ul class="models"><li class="model"><div class="vis"><img src="../assets/shots/candidate-evaluation.jpg" width="1200" height="750" loading="lazy" alt=""></div><div class="body"><h2>نظام تقييم المرشحين</h2><p>عدة مقيمين يقيمون المرشح على معايير موحدة، ثم تقارن النتائج ويصدر تقرير.</p><div class="acts"><button class="btn primary small copy" type="button">انسخ البرومبت</button><a class="tlink" href="../projects/candidate-evaluation/">تصفح النموذج</a></div><details><summary>اعرض البرومبت</summary><pre class="prompt" data-body="نظام تقييم مرشحين للتوظيف. المطلوب:
+1. صفحة إدارة أضيف فيها المرشحين والوظيفة والمقيمين.
+2. نموذج تقييم بمعايير عامة ومعايير خاصة بالوظيفة، ولكل معيار درجة من 1 إلى 5 وملاحظة، بوزن 40% للعامة و60% للخاصة.
+3. كل مقيم يدخل تقييمه مستقلا، مع نقاط القوة والضعف والتوصية.
+4. صفحة تحليل تقارن المرشحين وتعرض متوسط كل مقيم.
+5. تصدير تقرير PDF لكل مرشح." dir="rtl"></pre></details></div></li><li class="model"><div class="vis"><div class="noshot" aria-hidden="true"><span></span><span></span><span></span><span></span></div></div><div class="body"><h2>نظام تقييم أداء الموظفين</h2><p>تقييم دوري بمعايير لها أوزان، يجمع تقييم الموظف لنفسه وتقييم مديره، وينتهي بخطة تطوير.</p><div class="acts"><button class="btn primary small copy" type="button">انسخ البرومبت</button><span class="nodemo">بدون نسخة تجريبية حاليا</span></div><details><summary>اعرض البرومبت</summary><pre class="prompt" data-body="نظام تقييم أداء الموظفين الدوري. المطلوب:
+1. قائمة الموظفين والإدارات والمديرين.
+2. دورة تقييم ربع سنوية أو سنوية بمعايير لها أوزان: الأهداف، والكفاءات، والسلوك.
+3. تقييم ذاتي من الموظف وتقييم من المدير، مع مقارنة بينهما.
+4. خطة تطوير لكل موظف.
+5. لوحة للإدارة تعرض توزيع النتائج، وتقرير لكل موظف." dir="rtl"></pre></details></div></li><li class="model"><div class="vis"><div class="noshot" aria-hidden="true"><span></span><span></span><span></span><span></span></div></div><div class="body"><h2>تتبع استهلاك عقود الخدمات</h2><p>يسجل كل طلب من العميل مقابل حدود باقته، وينبه قبل التجاوز، ويخرج تقريرا شهريا.</p><div class="acts"><button class="btn primary small copy" type="button">انسخ البرومبت</button><span class="nodemo">بدون نسخة تجريبية حاليا</span></div><details><summary>اعرض البرومبت</summary><pre class="prompt" data-body="نظام تتبع استهلاك عقود الخدمات السنوية. المطلوب:
+1. لكل عميل باقة فيها حد سنوي لكل خدمة، بالساعات أو بعدد الطلبات.
+2. تسجيل كل طلب: العميل، والخدمة، والتاريخ، والكمية، والمسؤول.
+3. لوحة تعرض نسبة استهلاك كل عميل من كل خدمة، وتنبه عند 80% وعند التجاوز.
+4. تقرير شهري لكل عميل جاهز للإرسال.
+5. قائمة بالطلبات خارج الباقة لفوترتها." dir="rtl"></pre></details></div></li><li class="model"><div class="vis"><img src="../assets/shots/client-needs-questionnaire.jpg" width="1200" height="750" loading="lazy" alt=""></div><div class="body"><h2>حصر احتياج العميل</h2><p>استبيان يقدر فيه العميل حاجته السنوية من كل خدمة، ويبنى عليه العرض.</p><div class="acts"><button class="btn primary small copy" type="button">انسخ البرومبت</button><a class="tlink" href="../projects/client-needs-questionnaire/">تصفح النموذج</a></div><details><summary>اعرض البرومبت</summary><pre class="prompt" data-body="استبيان حصر احتياج العميل السنوي. المطلوب:
+1. بيانات العميل الأساسية.
+2. قائمة بخدماتنا، ويحدد العميل لكل خدمة العدد المتوقع في السنة من خيارات جاهزة.
+3. شريط تقدم وحفظ تلقائي للإجابات.
+4. صفحة ملخص في النهاية يراجعها العميل قبل الإرسال.
+5. إرسال الإجابات إلى بريدي، مع ملخص يقترح الباقة المناسبة.
+اسألني أولا عن قائمة خدماتنا." dir="rtl"></pre></details></div></li><li class="model"><div class="vis"><img src="../assets/shots/bd-pipeline-tracker.jpg" width="1200" height="750" loading="lazy" alt=""></div><div class="body"><h2>متابعة عملاء تطوير الأعمال</h2><p>العملاء، والفرص حسب المرحلة، والمهام، والتعاقدات والتحصيل في مكان واحد.</p><div class="acts"><button class="btn primary small copy" type="button">انسخ البرومبت</button><a class="tlink" href="../projects/bd-pipeline-tracker/">تصفح النموذج</a></div><details><summary>اعرض البرومبت</summary><pre class="prompt" data-body="نظام متابعة عملاء لفريق تطوير الأعمال. المطلوب:
+1. العملاء وجهات الاتصال.
+2. الفرص على لوحة بمراحل تسحب بينها البطاقات، من التواصل الأول إلى التعاقد، مع القيمة والمسؤول والخطوة التالية.
+3. صفحة «اليوم» للمهام المتأخرة والفرص التي تحتاج متابعة.
+4. التعاقدات والدفعات وما تأخر منها.
+5. سجل النشاطات لكل عميل." dir="rtl"></pre></details></div></li><li class="model"><div class="vis"><img src="../assets/shots/client-intake.jpg" width="1200" height="750" loading="lazy" alt=""></div><div class="body"><h2>ملف استقبال العميل</h2><p>يحول ملاحظات أول مكالمة إلى ملف مرتب يكمله العميل بنفسه.</p><div class="acts"><button class="btn primary small copy" type="button">انسخ البرومبت</button><a class="tlink" href="../projects/client-intake/">تصفح النموذج</a></div><details><summary>اعرض البرومبت</summary><pre class="prompt" data-body="أداة استقبال العميل الجديد. المطلوب:
+1. خانة ألصق فيها ملاحظاتي من أول مكالمة كما كتبتها.
+2. تنتج ملفا للعميل فيه ملخص ما فهمناه، وأسئلة محددة عن الناقص، وقائمة المستندات المطلوبة.
+3. العميل يكمل الملف بنفسه.
+4. نص رسالة واتساب جاهز لإرسال الملف.
+5. نسخة قابلة للطباعة." dir="rtl"></pre></details></div></li><li class="model"><div class="vis"><img src="../assets/shots/cold-calling-system.jpg" width="1200" height="750" loading="lazy" alt=""></div><div class="body"><h2>نظام الاتصال البارد</h2><p>قائمة اتصال، ومع كل اسم بطاقة تجهز المندوب للمكالمة.</p><div class="acts"><button class="btn primary small copy" type="button">انسخ البرومبت</button><a class="tlink" href="../projects/cold-calling-system/">تصفح النموذج</a></div><details><summary>اعرض البرومبت</summary><pre class="prompt" data-body="نظام اتصال بارد لمندوب المبيعات. المطلوب:
+1. قائمة عملاء محتملين أرفعها من ملف.
+2. لكل اسم بطاقة مكالمة: من هو، وخلفية شركته، وسبب التواصل، ونقاط الحديث، والاعتراضات المتوقعة والرد عليها.
+3. تسجيل نتيجة كل مكالمة وموعد المتابعة.
+4. عدادات: تم الاتصال، مهتم، متبق.
+5. بحث وتصفية حسب القطاع والحالة." dir="rtl"></pre></details></div></li><li class="model"><div class="vis"><img src="../assets/shots/eligibility-checker.jpg" width="1200" height="750" loading="lazy" alt=""></div><div class="body"><h2>فاحص الأهلية</h2><p>أسئلة قصيرة يعرف بها الزائر خلال دقيقة إن كان مؤهلا للخدمة.</p><div class="acts"><button class="btn primary small copy" type="button">انسخ البرومبت</button><a class="tlink" href="../projects/eligibility-checker/">تصفح النموذج</a></div><details><summary>اعرض البرومبت</summary><pre class="prompt" data-body="فاحص أهلية لحملة تسويقية. المطلوب:
+1. أسئلة قصيرة بلغة بسيطة يجيب عنها الزائر.
+2. نتيجة فورية: مؤهل، أو غير مؤهل، أو يحتاج مراجعة، مع شرح السبب.
+3. زر يحول الزائر المؤهل إلى واتساب ومعه ملخص إجاباته.
+4. صفحة واحدة سريعة تناسب الجوال.
+اسألني أولا عن شروط الأهلية ورقم الواتساب." dir="rtl"></pre></details></div></li></ul>
+<section class="skills"><h2>مهارات جاهزة</h2><p>ملفات مهارات تثبتها في Claude وتعدلها على عملك.</p><ul><li><h3>مهارات العروض والمنافسات</h3><p>ثلاث مهارات تعمل داخل Claude: عروض المنافسات من الكراسة إلى الملف النهائي، وملف العميل، وحجب البيانات الحساسة.</p><a class="tlink" href="https://github.com/m-alibrahim/portfolio/tree/main/projects/claude-skills">افتح الملفات</a></li><li><h3>حزمة استهداف 100 عميل</h3><p>سلسلة مهارات تبني قائمة مئة شركة مستهدفة وصناع قرارها ورسائل لكل واحدة.</p><a class="tlink" href="https://github.com/m-alibrahim/portfolio/tree/main/projects/recruitment-dream-100-toolkit">افتح الملفات</a></li></ul></section>
+</div></main>
+<footer><div class="wrap"><span>© 2026 محمد البراهيم</span><span class="sp"></span><a href="https://www.linkedin.com/in/mohammed-al-ibrahim-0b7192275/">لينكدإن</a><a href="https://wa.me/966595521229?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D9%88%D8%B5%D9%84%D8%AA%20%D8%A5%D9%84%D9%8A%D9%83%20%D9%85%D9%86%20%D9%85%D9%88%D9%82%D8%B9%D9%83%20%D9%88%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%AE%D8%AF%D9%85%D8%A7%D8%AA%D9%83.">واتساب</a><a href="mailto:m.alibrahim.ksa@gmail.com">البريد</a></div></footer>
+<a class="fab" href="https://wa.me/966595521229?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D9%88%D8%B5%D9%84%D8%AA%20%D8%A5%D9%84%D9%8A%D9%83%20%D9%85%D9%86%20%D9%85%D9%88%D9%82%D8%B9%D9%83%20%D9%88%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%AE%D8%AF%D9%85%D8%A7%D8%AA%D9%83." aria-label="واتساب"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M21 11.5a8.5 8.5 0 0 1-12.7 7.400L3 20.500l1.500-5.100A8.500 8.500 0 1 1 21 11.500z" fill="none" stroke="currentColor" stroke-width="1.800" stroke-linejoin="round"/><path d="M9 9.500c0 3 2.500 5.500 5.500 5.500" fill="none" stroke="currentColor" stroke-width="1.800" stroke-linecap="round"/></svg></a>
+<script>window.LIB={"tpl": "ابن لي {body}\n\nعن جهتي:\n- الاسم: {company}\n- القطاع: {sector}\n- اللون الأساسي للهوية: {color}\n- الشعار: مرفق مع هذه الرسالة، ضعه في أعلى الصفحة.\n- لغة النظام: {ui}\n\nشروط البناء:\n- تطبيق ويب يعمل في المتصفح، بتصميم نظيف يناسب الجوال والكمبيوتر.\n- استخدم مصطلحات قطاعي وأمثلة منه.\n- ابدأ ببيانات تجريبية وهمية حتى أرى النظام يعمل، مع زر لمسحها.\n- قبل أن تبدأ، اسألني عن أي تفصيل ناقص، مثل أسماء الخدمات أو المعايير أو المراحل.", "blankCompany": "[اسم شركتك]", "blankSector": "[قطاعك]", "copy": "انسخ البرومبت", "copied": "تم النسخ"};</script>
+<script src="../assets/library.js" defer></script>
+</body>
+</html>
